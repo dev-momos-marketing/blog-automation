@@ -7,7 +7,7 @@ author: Vincent Nguyen
 featured: false
 ---
 
-If you're running a hotel group, you know that guests read reviews before they book, and they read your replies too.
+If you're running a hotel group, you know that guests read reviews before they book.
 
 It's easy to keep up with reviews when you have one property. However, as you grow to many properties, it gets harder, because:
 

@@ -45,3 +45,16 @@ All URLs checked 2026-12-01.
 - G2 and Capterra pages returned HTTP 403, so no G2 ratings are included.
 - Hotel Tech Report reviewer complaints about billing errors and refunds were left out (serious, but few reviews and tied to pricing).
 - No dated 2026 Revinate news found; no ownership change claimed.
+
+## Added in the 2026-12-01 rewrite (house-style version)
+- https://www.guestrevu.com/ (re-checked with WebFetch: "more than 10,000 properties in over 100 countries"; page does not say whether AI replies post automatically)
+- https://www.customer-alliance.com/en/ (re-checked with WebFetch: 5k+ hotels supported; Dorint Hotels & Resorts case study, about 60 hotels; NPS and CSAT tracked across properties; page does not say whether AI replies are drafts or auto-posted)
+- https://birdeye.com/hospitality/ (re-checked with WebFetch: 150+ sites; collects guest reviews automatically; after-check-out automation is referral requests, so the post no longer says review requests go out after check-out; no PMS integrations named)
+- https://www.capterra.com/p/152997/BirdEye/reviews/ and https://www.g2.com/products/birdeye/reviews (Birdeye reviewer themes via search snippets, as in sources/birdeye-alternatives-for-hotels.md)
+- https://www.capterra.com/p/140176/Yext/reviews/ (Yext reviewer theme, as in sources/reputation-alternatives.md)
+- https://hoteltechreport.com/operations/reputation-management/reviewpro (ReviewPro integration gaps theme, as in sources/reviewpro-alternatives.md)
+- https://hoteltechreport.com/operations/reputation-management/trustyou (TrustYou delayed updates theme, as in sources/trustyou-alternatives.md)
+- https://mara-solutions.com/ (surveys steer happy guests toward public reviews; review widgets; used for the review-gating caution)
+- https://support.google.com/contributionpolicy/answer/7400114 (Google policy: no incentives for posting or changing reviews, no selective solicitation of positive reviews)
+- https://www.momos.com/product/unified-inbox, https://www.momos.com/alfie, https://www.momos.com/product/customer-recovery (internal links required by the brief; Momos facts still come only from the brief)
+- Dropped in rewrite: Momos "#2 burger brand in the world, 6,500+ locations" line (not in the approved Momos fact list); GuestRevu's free LITE tier (plan name / pricing).

@@ -57,3 +57,14 @@ All URLs checked on 2026-12-01. G2 and Capterra pages returned 403 to direct fet
 ## Google review policy
 
 - https://support.google.com/contributionpolicy/answer/7400114 (Google Maps prohibited content policy: no incentives for posting or changing reviews, no selective solicitation of positive reviews). Checked 2026-12-01.
+
+
+## Added in the house-style rewrite (checked 2026-12-01 with WebFetch)
+
+- https://reputation.com/solutions/industries/retail (Reputation: corporate can set pre-approved response templates and workflows; POS/CRM feedback triggers tied to purchases or service tickets; RepScore revenue correlation claim with no methodology shown). Checked 2026-12-01.
+- https://www.yext.com/platform/reviews (Yext: Action Center requests more reviews when a location falls behind nearby competitors; Scout by Yext mobile app; no surveys or recovery workflow described). Checked 2026-12-01.
+- https://uberall.com/en-us/products/reviews (Uberall: Shopify and Zendesk named, plus CRM/BI integrations; bulk replies; no surveys, ticketing or recovery workflow described). Checked 2026-12-01.
+- https://www.alchemer.com/reputation-management/ (Alchemer: AI Removal Assistant for flagging and requesting removal of bad Google reviews; AI replies with optional human review; Slack and Microsoft Teams named, no POS integrations mentioned). Checked 2026-12-01.
+- https://www.reviewtrackers.com/ (ReviewTrackers: competitor analysis, review widgets; no AI replies or surveys mentioned). Checked 2026-12-01.
+- https://business.trustpilot.com/ (Trustpilot: integrations incl. Shopify, WooCommerce, Salesforce, Zendesk; location-specific QR codes connect offline purchases with online reviews; no replying on Google or other sites described). Checked 2026-12-01.
+- https://www.bazaarvoice.com/ (Bazaarvoice: Q&A on product pages, moderation, River Island 184% conversion lift case study; no review response or store/local Google reviews described). Checked 2026-12-01.

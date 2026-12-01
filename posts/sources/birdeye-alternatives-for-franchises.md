@@ -59,3 +59,14 @@ All URLs checked on 2026-12-01. G2 and Capterra pages returned 403 to direct fet
 ## Google review policy
 
 - https://support.google.com/contributionpolicy/answer/7400114 (Google Maps prohibited content policy: no incentives for posting or changing reviews, no selective solicitation of positive reviews). Checked 2026-12-01.
+
+
+## Added in the house-style rewrite (checked 2026-12-01 with WebFetch)
+
+- https://reputation.com/solutions/use-cases/managing-reputation-at-scale (Reputation: Young's across 268 locations improved response rates; real-time alerts on negative trends in a cluster of locations; Reputation IQ reduces custom report backlogs; no franchise-specific features described). Checked 2026-12-01.
+- https://uberall.com/en-us/solutions/franchise (Uberall: "mobile-friendly tools" for replying to reviews (no dedicated app named, so the post now says mobile-friendly tools); review alerts for every location; Pizza Hut testimonial on brand and franchisee level). Checked 2026-12-01.
+- https://www.rioseo.com/platform/local-reviews/ (Rio SEO: competitor benchmarking by location; review requests/generation not mentioned; responses not described as AI-generated). Checked 2026-12-01.
+- https://gatherup.com/ (GatherUp: "Negative reviews are never answered automatically"; works with most CRM and POS systems, some via Zapier; no survey feature described). Checked 2026-12-01.
+- https://www.synup.com/solutions/franchisee (Synup: logins optional, units run in the background; 94% of agent actions approved without edits). Checked 2026-12-01.
+- https://www.alchemer.com/reputation-management/ (Alchemer: AI Removal Assistant; role-based permissions; no mobile app mentioned). Checked 2026-12-01.
+- https://www.yext.com/platform/reviews (Yext: Action Center auto-requests when a location trails nearby competitors; rolled-up competitor score; no surveys or recovery workflow described). Checked 2026-12-01.

@@ -58,3 +58,14 @@ All URLs checked on 2026-12-01. G2 and Capterra pages returned 403 to direct fet
 ## Google review policy
 
 - https://support.google.com/contributionpolicy/answer/7400114 (Google Maps prohibited content policy: no incentives for posting or changing reviews, no selective solicitation of positive reviews). Checked 2026-12-01.
+
+
+## Added in the house-style rewrite (checked 2026-12-01 with WebFetch)
+
+- https://reputation.com/solutions/industries/automotive (Reputation: "Most dealer groups are live within 30 days"; feedback categorized by experience type, reported separately or combined). Checked 2026-12-01.
+- https://www.widewail.com/ (Widewail: approved vendor in Lexus, Hyundai, Genesis, BMW, MINI, Kia, Mitsubishi digital programs; dealer groups incl. Lithia Motors, Germain Automotive; monthly Staff Performance email; OEM network view of score, rating, response rate, volume; Google mentioned, DealerRater and Cars.com not mentioned on homepage). Checked 2026-12-01.
+- https://www.podium.com/product/reviews (Podium: reviews sync with contact profiles; automatic reminders; no sentiment/topic analysis or multi-location reporting described). Checked 2026-12-01.
+- https://www.kenect.com/product/reputation-management (Kenect: Belk Ford grew from under 200 to over 1,000 reviews; text up to 58% vs about 2% for email; AI replies and analytics not described). Checked 2026-12-01.
+- https://digitalairstrike.com/solutions/loyalty/online-reputation-management (Digital Air Strike: Mission Control dashboard by corporate, division, group, store or employee, tracks top competitors; reviewers entered to win a gift card (amount left out of the post per the no-dollar-figures rule)). Checked 2026-12-01.
+- https://www.alchemer.com/reputation-management/ (Alchemer: AI Removal Assistant; AI replies with optional human review; no mobile app mentioned). Checked 2026-12-01.
+- https://www.reviewtrackers.com/ (ReviewTrackers: competitor analysis, review widgets; no AI replies mentioned). Checked 2026-12-01.

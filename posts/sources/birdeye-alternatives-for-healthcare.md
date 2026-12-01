@@ -57,3 +57,10 @@ All URLs checked on 2026-12-01. G2 and Capterra pages returned 403 to direct fet
 ## Google review policy
 
 - https://support.google.com/contributionpolicy/answer/7400114 (Google Maps prohibited content policy: no incentives for posting or changing reviews, no selective solicitation of positive reviews). Checked 2026-12-01.
+
+
+## Added in the house-style rewrite (checked 2026-12-01 with WebFetch)
+
+- https://www.repugen.com/ (RepuGen: case studies incl. MemorialCare and Triad Radiology Associates; dissatisfied patients routed to a "private recovery process"; "No long-term contract required"). Checked 2026-12-01.
+- https://rater8.com/ (rater8: team gets a practice "up and running with rater8 in days"; "organizational unit management" mentioned without detail; low-rating alerts). Checked 2026-12-01.
+- https://www.getweave.com/reviews/ (Weave: notifies you each time you get a review; a manual invite replaces a pending automatic one to prevent duplicates; no AI replies, public replies, review analytics or sentiment analysis described). Checked 2026-12-01.

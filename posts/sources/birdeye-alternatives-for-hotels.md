@@ -51,3 +51,14 @@ All URLs checked on 2026-12-01. G2 and Capterra pages returned 403 to direct fet
 ## Google review policy
 
 - https://support.google.com/contributionpolicy/answer/7400114 (Google Maps prohibited content policy: no incentives for posting or changing reviews, no selective solicitation of positive reviews). Checked 2026-12-01.
+
+
+## Added in the house-style rewrite (checked 2026-12-01 with WebFetch)
+
+- https://www.trustyou.com/ (TrustYou: 80+ review platforms; Response AI with adjustable length and formality; Ask TrustYou answers in the language of the question; Mandarin Oriental and Taj Mahal Palace Mumbai customer stories; agent voice and OTA extranet marked "coming soon"). Checked 2026-12-01.
+- https://www.shijigroup.com/reviewpro-reputation (www.reviewpro.com now redirects here. Reviewpro: filter by source, language and location; case management listed with few details; Paradores and Coast Hotels testimonials; Paradores on corporate and property level views). Checked 2026-12-01.
+- https://www.revinate.com/hotel-software/reputation-management/ (Revinate: Strand Palace 72% increase in online reviews; Aqua-Aston Hospitality named; supported languages not mentioned). Checked 2026-12-01.
+- https://www.guestrevu.com/ (GuestRevu: multi-language surveys; group property data compares whole group or subsets; PMS sends surveys after checkout; alerts on criteria you set; benchmark against chosen competitors). Checked 2026-12-01.
+- https://www.customer-alliance.com/en/ (Customer Alliance: 100+ integrations with PMS, CRM and revenue systems; scheduled email reports incl. for non-users; AI Reply assistant in multiple languages; Dorint customer since 2013; European case studies). Checked 2026-12-01.
+- https://uberall.com/en-us/products/reviews (Uberall: no customer surveys, ticketing or recovery workflow described). Checked 2026-12-01.
+- https://www.yext.com/platform/reviews (Yext: Scout by Yext mobile app; Journey Intelligence from booking to checkout; languages not mentioned). Checked 2026-12-01.
