@@ -46,3 +46,14 @@ All URLs checked 2026-12-01.
 - G2 and Capterra pages returned HTTP 403, so no G2 ratings are included.
 - Hotel Tech Report ratings were seen but not used, since the brief only allows G2/Capterra ratings.
 - Medallia: hospitality review material found was dated (6+ years old), so it was left out.
+
+## Added in the 2026-12-01 rewrite (house-style version)
+- https://www.guestrevu.com/ (re-checked with WebFetch: "more than 10,000 properties in over 100 countries"; AI writes management responses "in seconds"; page does not say whether AI replies post automatically; audience described only as hospitality)
+- https://www.customer-alliance.com/en/ (re-checked with WebFetch: 5k+ hotels supported; Dorint Hotels & Resorts case study, about 60 hotels, 19 portals; NPS and CSAT tracked across properties; page does not say whether AI replies are drafts or auto-posted)
+- https://birdeye.com/hospitality/ (re-checked with WebFetch: 150+ sites incl. Google, Facebook, Expedia; "collecting and leveraging guest reviews automatically"; the after-check-out automation is described as referral requests, so the post no longer says review requests go out after check-out; no PMS or hotel system integrations named)
+- https://www.revinate.com/ (12,500+ hotels; already verified in sources/birdeye-alternatives-for-hotels.md)
+- https://www.capterra.com/p/152997/BirdEye/reviews/ and https://www.g2.com/products/birdeye/reviews (Birdeye reviewer themes via search snippets, as in sources/birdeye-alternatives-for-hotels.md: support and ease of use praised; learning curve, confusing dashboard, integrations that stop syncing)
+- https://www.capterra.com/p/140176/Yext/reviews/ (Yext reviewer theme, as in sources/reputation-alternatives.md: works well at 50+ locations, harder to justify for one to five)
+- https://support.google.com/contributionpolicy/answer/7400114 (Google policy: no incentives for posting or changing reviews, no selective solicitation of positive reviews; used in FAQ and MARA con)
+- https://www.momos.com/product/unified-inbox, https://www.momos.com/alfie, https://www.momos.com/product/customer-recovery (internal links required by the brief; Momos facts still come only from the brief)
+- Dropped in rewrite: "updated review" wording in the Momos pros (brief bans saying Momos gets reviews updated); GuestRevu's free LITE tier (plan name / pricing).

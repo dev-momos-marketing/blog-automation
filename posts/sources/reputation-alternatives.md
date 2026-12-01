@@ -14,6 +14,7 @@ All pages checked 2026-12-01. Capterra ratings read from each listing's page dat
 - https://www.momos.com/alfie
 - https://www.momos.com/product/customer-recovery
 - https://www.momos.com/book-a-demo
+- https://www.momos.com/product/unified-inbox (linked in the Momos section)
 - (Momos claims, proof points and cons taken only from the approved Momos fact list in the brief)
 
 ## Birdeye
@@ -50,3 +51,6 @@ All pages checked 2026-12-01. Capterra ratings read from each listing's page dat
 - https://www.podium.com/
 - https://www.podium.com/product/reviews
 - https://www.capterra.com/p/164285/Podium/reviews/ (4.2/5, 527 reviews; review themes)
+
+## Google review policy (used in the FAQ)
+- https://support.google.com/contributionpolicy/answer/7400114 (checked 2026-12-01: bans content posted due to incentives such as payment, discounts or free goods; merchants may not "discourage or prohibit negative reviews, or selectively solicit positive reviews from customers")

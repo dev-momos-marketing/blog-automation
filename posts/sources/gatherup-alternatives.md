@@ -13,6 +13,7 @@ All pages checked 2026-12-01. Capterra ratings read from each listing's page dat
 - https://www.momos.com/alfie
 - https://www.momos.com/product/customer-recovery
 - https://www.momos.com/book-a-demo
+- https://www.momos.com/product/unified-inbox (linked in the Momos section)
 - (Momos claims, proof points and cons taken only from the approved Momos fact list in the brief)
 
 ## Birdeye
@@ -47,3 +48,6 @@ All pages checked 2026-12-01. Capterra ratings read from each listing's page dat
 - https://www.alchemer.com/resources/blog/alchemer-acquires-chatmeter-to-unify-customer-feedback-intelligence/ (acquisition, Sept 24, 2025; KKR portfolio company)
 - https://www.chatmeter.com/ ("Chatmeter is now part of Alchemer"; listings on Google, Apple Maps, 70+ directories)
 - Note: Capterra and Software Advice Chatmeter listings returned 404 and G2 blocked automated access, so no rating is shown
+
+## Google review policy (used in the FAQ)
+- https://support.google.com/contributionpolicy/answer/7400114 (checked 2026-12-01: bans content posted due to incentives such as payment, discounts or free goods; merchants may not "discourage or prohibit negative reviews, or selectively solicit positive reviews from customers")
