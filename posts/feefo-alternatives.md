@@ -223,7 +223,7 @@ Its ownership has changed twice in recent years. InMoment bought ReviewTrackers 
 
 **Key features**
 
-- **Review solicitation:** Automated [review solicitation](https://www.momos.com/glossary/review-solicitation) campaigns.
+- **Review solicitation:** Automated review request campaigns.
 - **AI Review Response:** AI help with writing replies to reviews.
 - **Keywords and alerts:** Get notified about reviews that matter.
 - **Experience Analysis:** Natural language processing to find what customers really think.

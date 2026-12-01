@@ -44,3 +44,6 @@ All URLs checked 2026-12-01.
 - https://www.alchemer.com/reputation-management/
 - https://www.alchemer.com/resources/blog/alchemer-acquires-chatmeter-to-unify-customer-feedback-intelligence/
 - https://ai.g2.com/product/alchemer-reputation-management
+
+## Google review policy (FAQ)
+- https://support.google.com/contributionpolicy/answer/7400114 (checked 2026-12-01: Maps "Prohibited & restricted content" policy bans incentives for reviews, selectively soliciting positive reviews, and pressuring customers to review on the premises; merchants may not ask staff to collect a set number of reviews)

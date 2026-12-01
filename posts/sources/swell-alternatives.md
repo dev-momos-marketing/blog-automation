@@ -14,6 +14,8 @@ Note for reviewers: G2, Capterra, GetApp, Software Advice and TrustRadius pages 
 - Momos facts from the provided brief only
 - https://www.momos.com/product/ai-review-manager
 - https://www.momos.com/book-a-demo
+- https://www.momos.com/product/unified-inbox, https://www.momos.com/alfie, https://www.momos.com/product/customer-recovery, https://www.momos.com/product/ai-review-manager (internal links added in 2027-style rewrite; facts still from the brief only)
+- https://www.momos.com/book-a-demo?utm_source=blog&utm_medium=bofu_content (demo link)
 
 ## Birdeye
 - https://birdeye.com/ (AI coworkers Jay, Myna, Robin; industries)
@@ -45,3 +47,10 @@ Note for reviewers: G2, Capterra, GetApp, Software Advice and TrustRadius pages 
 
 ## NiceJob
 - https://get.nicejob.com/ (service business focus, AI Replies, widgets, franchise page, Jobber/QuickBooks/Square)
+
+## Added in rewrite (facts reused from sibling posts' checked sources)
+- https://www.g2.com/products/repugen/reviews and https://www.softwareadvice.com/customer-satisfaction/repugen-profile/reviews/ (RepuGen menus / report design theme via search results; direct fetch 403)
+- https://www.alchemer.com/reputation-management/ (listings management sold as a separate product)
+
+## Google review policy
+- https://support.google.com/contributionpolicy/answer/7400114 (checked 2026-12-01: businesses may not offer incentives for reviews, discourage negative reviews or selectively solicit positive reviews; used in FAQ)

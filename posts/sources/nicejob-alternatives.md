@@ -45,3 +45,6 @@ All URLs checked 2026-12-01.
 
 ## Housecall Pro
 - https://www.housecallpro.com/features/reviews/ (automated requests with follow-ups, AI-personalized requests, Google/Facebook dashboard, alerts, employee insight, teams of 1 to 100+)
+
+## Google review policy (FAQ)
+- https://support.google.com/contributionpolicy/answer/7400114 (checked 2026-12-01: Maps "Prohibited & restricted content" policy bans incentives for reviews, selectively soliciting positive reviews, and pressuring customers to review on the premises; merchants may not ask staff to collect a set number of reviews)

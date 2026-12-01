@@ -14,6 +14,8 @@ Note for reviewers: G2, Capterra and TrustRadius pages returned HTTP 403 to dire
 - Momos facts from the provided brief only
 - https://www.momos.com/product/ai-review-manager
 - https://www.momos.com/book-a-demo
+- https://www.momos.com/product/unified-inbox, https://www.momos.com/alfie, https://www.momos.com/product/customer-recovery, https://www.momos.com/product/ai-review-manager (internal links added in 2027-style rewrite; facts still from the brief only)
+- https://www.momos.com/book-a-demo?utm_source=blog&utm_medium=bofu_content (demo link)
 
 ## Birdeye
 - https://birdeye.com/
@@ -45,3 +47,10 @@ Note for reviewers: G2, Capterra and TrustRadius pages returned HTTP 403 to dire
 
 ## Synup
 - https://www.synup.com/ (Sydekick agent, review monitoring, review generation, AI-drafted replies with approval, audience segments, agency white-label)
+
+## Added in rewrite (facts reused from sibling posts' checked sources)
+- https://birdeye.com/healthcare/ (Birdeye enterprise controls: SSO, audit logs, role-based access, tiered approvals)
+- https://www.softwareadvice.com/review-management/feefo-profile/ (Feefo integration support theme, Magento and Shopify, via search results; direct fetch 403)
+
+## Google review policy
+- https://support.google.com/contributionpolicy/answer/7400114 (checked 2026-12-01: businesses may not offer incentives for reviews, discourage negative reviews or selectively solicit positive reviews; used in FAQ)

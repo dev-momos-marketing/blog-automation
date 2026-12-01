@@ -111,7 +111,7 @@ Its sectors include automotive, retail, finance and insurance, and health and we
 
 **Key features**
 
-- **Location Feedback:** Per-branch reviews through location codes, with each location's [star rating](https://www.momos.com/glossary/star-rating) shown on Google.
+- **Location Feedback:** Per-branch reviews through location codes, with each location's star rating shown on Google.
 - **Branch codes:** Attribute reviews to a franchise or staff member and filter reports.
 - **AI Replies:** Automated replies that sound human.
 - **AI Moderation:** Screens reviews automatically, with a human moderator for flagged ones.

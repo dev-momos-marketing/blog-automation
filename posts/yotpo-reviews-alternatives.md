@@ -286,7 +286,7 @@ Often, yes. Bazaarvoice and PowerReviews compete with Yotpo on product reviews, 
 
 ### How Can Stores Get More Reviews Without Breaking Google's Rules?
 
-Ask every customer for a review in the same way. Google's policy bans offering incentives such as discounts or free goods in exchange for reviews, and it bans [review gating](https://www.momos.com/glossary/review-gating), which means only asking happy customers. Google also says staff should not pressure people to leave reviews while they are in the store, so keep QR codes and receipts low-key.
+Ask every customer for a review in the same way. Google's policy bans offering incentives such as discounts or free goods in exchange for reviews, and it bans [review gating](https://www.momos.com/glossary/review-gating), which means only asking happy customers. Google also says staff should not pressure people to leave reviews while they are in the store, so let shoppers decide for themselves whether to scan a QR code.
 
 ### Can AI Reply To Store Reviews Safely?
 

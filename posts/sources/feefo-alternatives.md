@@ -16,6 +16,8 @@ Note for reviewers: G2, Capterra, Software Advice and TrustRadius pages returned
 - Momos facts from the provided brief only
 - https://www.momos.com/product/ai-review-manager
 - https://www.momos.com/book-a-demo
+- https://www.momos.com/product/unified-inbox, https://www.momos.com/alfie, https://www.momos.com/product/customer-recovery, https://www.momos.com/product/ai-review-manager (internal links added in 2027-style rewrite; facts still from the brief only)
+- https://www.momos.com/book-a-demo?utm_source=blog&utm_medium=bofu_content (demo link)
 
 ## Birdeye
 - https://birdeye.com/ (AI coworkers, industries)
@@ -53,3 +55,11 @@ Note for reviewers: G2, Capterra, Software Advice and TrustRadius pages returned
 - https://blog.reviews.io/post/ecommerce-just-got-clearer-introducing-clearer-io (AppHub rebranded as Clearer.io, post dated Oct 28, 2024)
 - https://www.reviews.io/front/local-reviews (local review collection, store comparison, sentiment analysis)
 - https://www.g2.com/products/reviews-io/reviews (support theme via search results; direct fetch 403)
+
+## Added in rewrite (facts reused from sibling posts' checked sources)
+- https://birdeye.com/healthcare/ (Birdeye enterprise controls: SSO, audit logs, role-based access, tiered approvals)
+- https://www.capterra.com/p/140801/ReviewTrackers/reviews/ (ReviewTrackers ease of use, late Yelp reviews and uneven alerts themes via search results; direct fetch 403)
+- https://www.capterra.com/p/201733/REVIEWS-io/reviews/ (REVIEWS.io hard setup and review-transfer error themes via search results; direct fetch 403)
+
+## Google review policy
+- https://support.google.com/contributionpolicy/answer/7400114 (checked 2026-12-01: businesses may not offer incentives for reviews, discourage negative reviews or selectively solicit positive reviews; used in FAQ)

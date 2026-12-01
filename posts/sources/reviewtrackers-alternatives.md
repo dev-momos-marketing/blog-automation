@@ -17,6 +17,8 @@ Note for reviewers: G2, Capterra, GetApp, Software Advice and TrustRadius pages 
 - Momos facts from the provided brief only
 - https://www.momos.com/product/customer-recovery
 - https://www.momos.com/book-a-demo
+- https://www.momos.com/product/unified-inbox, https://www.momos.com/alfie, https://www.momos.com/product/customer-recovery, https://www.momos.com/product/ai-review-manager (internal links added in 2027-style rewrite; facts still from the brief only)
+- https://www.momos.com/book-a-demo?utm_source=blog&utm_medium=bofu_content (demo link)
 
 ## Birdeye
 - https://birdeye.com/
@@ -43,3 +45,6 @@ Note for reviewers: G2, Capterra, GetApp, Software Advice and TrustRadius pages 
 ## Podium
 - https://www.podium.com/ (AI Employee, industries: auto dealerships, home services, aesthetics and wellness, retail)
 - https://www.podium.com/product/reviews (textable review invites, reminders, AI Reputation Specialist, review inbox; no multi-location detail)
+
+## Google review policy
+- https://support.google.com/contributionpolicy/answer/7400114 (checked 2026-12-01: businesses may not offer incentives for reviews, discourage negative reviews or selectively solicit positive reviews; used in FAQ)

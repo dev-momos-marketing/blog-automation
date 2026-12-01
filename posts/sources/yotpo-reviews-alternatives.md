@@ -44,3 +44,6 @@ All URLs checked 2026-12-01.
 - https://en.wikipedia.org/wiki/PowerReviews (1WorldSync acquisition Aug 2023)
 - https://www.summitpartners.com/news/syndigo-acquires-1worldsync-to-accelerate-modern-commerce-through-leading-global-commerce-network-and-ai-first-pxm (Syndigo acquires 1WorldSync, Sept 3, 2025, mentions PowerReviews)
 - https://www.capterra.com/p/168700/PowerReviews/reviews/ (3.4/5 from 7 reviews, not used as a rating line; glitches, old dashboard, email request not editable)
+
+## Google review policy (FAQ)
+- https://support.google.com/contributionpolicy/answer/7400114 (checked 2026-12-01: Maps "Prohibited & restricted content" policy bans incentives for reviews, selectively soliciting positive reviews, and pressuring customers to review on the premises; merchants may not ask staff to collect a set number of reviews)

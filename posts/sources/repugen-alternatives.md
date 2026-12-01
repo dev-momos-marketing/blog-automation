@@ -14,6 +14,8 @@ Note for reviewers: G2, Capterra, GetApp, Software Advice and TrustRadius pages 
 - Momos facts from the provided brief only
 - https://www.momos.com/product/ai-review-manager
 - https://www.momos.com/book-a-demo
+- https://www.momos.com/product/unified-inbox, https://www.momos.com/alfie, https://www.momos.com/product/customer-recovery, https://www.momos.com/product/ai-review-manager (internal links added in 2027-style rewrite; facts still from the brief only)
+- https://www.momos.com/book-a-demo?utm_source=blog&utm_medium=bofu_content (demo link)
 
 ## Swell (SwellCX)
 - https://www.swellcx.com/ (target buyers, specialties, EHR-triggered invites, AI drafts, ticketing, hierarchy reporting, surveys, integrations, sync monitoring, HIPAA/SOC 2 statement)
@@ -42,3 +44,12 @@ Note for reviewers: G2, Capterra, GetApp, Software Advice and TrustRadius pages 
 ## Alchemer Reputation Management (formerly Chatmeter)
 - https://www.alchemer.com/reputation-management/
 - https://www.alchemer.com/resources/blog/alchemer-acquires-chatmeter-to-unify-customer-feedback-intelligence/ (Sept 24, 2025)
+
+## Added in rewrite (facts reused from sibling posts' checked sources)
+- https://www.capterra.com/p/172802/Swell/reviews/ and https://www.getapp.com/customer-management-software/a/swell-cx/reviews/ (Swell integration delays and texting glitches themes via search results)
+- https://www.yext.com/platform/reviews (Scout app)
+- https://www.alchemer.com/reputation-management/ (listings management sold as a separate product)
+- https://birdeye.com/ (industries beyond healthcare)
+
+## Google review policy
+- https://support.google.com/contributionpolicy/answer/7400114 (checked 2026-12-01: businesses may not offer incentives for reviews, discourage negative reviews or selectively solicit positive reviews; used in FAQ)

@@ -44,3 +44,6 @@ All URLs checked 2026-12-01.
 
 ## Jobber
 - https://www.getjobber.com/features/reviews/
+
+## Google review policy (FAQ)
+- https://support.google.com/contributionpolicy/answer/7400114 (checked 2026-12-01: Maps "Prohibited & restricted content" policy bans incentives for reviews, selectively soliciting positive reviews, and pressuring customers to review on the premises; merchants may not ask staff to collect a set number of reviews)

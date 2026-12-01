@@ -44,3 +44,6 @@ All URLs checked 2026-12-01.
 - https://en.wikipedia.org/wiki/PowerReviews (Bazaarvoice 2012 purchase, 2014 sale to Viewpoints, 1WorldSync 2023)
 - https://www.summitpartners.com/news/syndigo-acquires-1worldsync-to-accelerate-modern-commerce-through-leading-global-commerce-network-and-ai-first-pxm (Sept 3, 2025)
 - https://www.capterra.com/p/168700/PowerReviews/reviews/ (7 reviews; rating not used)
+
+## Google review policy (FAQ)
+- https://support.google.com/contributionpolicy/answer/7400114 (checked 2026-12-01: Maps "Prohibited & restricted content" policy bans incentives for reviews, selectively soliciting positive reviews, and pressuring customers to review on the premises; merchants may not ask staff to collect a set number of reviews)
