@@ -1,40 +1,45 @@
 {
- "embeds": "<template data-embed=\"keyTakeaways\">\n<div id=\"key-takeaways\">\n<style>\n#key-takeaways,#key-takeaways *{box-sizing:border-box;margin:0;padding:0}\n#key-takeaways{font-family:'Poppins',sans-serif;background:#FDF7F6;border:1px solid #F4DEDB;border-left:4px solid #D73E33;border-radius:12px;padding:24px 28px;max-width:860px}\n#key-takeaways .t{font-size:13px;font-weight:600;color:#D73E33;text-transform:uppercase;letter-spacing:1.2px;margin-bottom:14px}\n#key-takeaways ul{list-style:none;display:grid;gap:12px}\n#key-takeaways li{position:relative;padding-left:30px;font-size:17px;line-height:1.6;color:#15181E}\n#key-takeaways li::before{content:\"\";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:#D73E33}\n#key-takeaways li::after{content:\"\";position:absolute;left:6px;top:9px;width:5px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}\n@media (max-width:600px){#key-takeaways{padding:20px}#key-takeaways li{font-size:16px}}\n</style>\n<div class=\"t\">Key takeaways</div>\n<ul>\n<li>REVIEWS.io is an ecommerce review platform, and its parent AppHub rebranded as Clearer.io while the product kept its name.</li>\n<li>Some G2 and Capterra reviewers report slow support and errors when moving reviews.</li>\n<li>Feefo and Trustpilot are the closest swaps for verified, per-branch review collection.</li>\n<li>Birdeye, Uberall, Yext and Reputation are built to manage public reviews across many locations.</li>\n<li>Momos says its AI delivers a 100% response rate, and it can trigger recovery that checks whether the fix worked.</li>\n</ul>\n</div>\n</template>\n<template data-embed=\"compare\">\n<div id=\"cmp\">\n<style>\n#cmp,#cmp *{box-sizing:border-box;margin:0;padding:0}\n#cmp{font-family:'Poppins',sans-serif;color:#15181E;max-width:860px}\n#cmp input{position:absolute;opacity:0;pointer-events:none}\n#cmp .head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}\n#cmp .ttl{font-size:13px;font-weight:600;color:#D73E33;text-transform:uppercase;letter-spacing:1.2px}\n#cmp .tabs{display:inline-flex;background:#F5EFEC;border:1px solid #E3DCDA;border-radius:999px;padding:4px;gap:4px}\n#cmp .tabs label{cursor:pointer;font-size:13px;font-weight:500;padding:7px 14px;border-radius:999px;color:#353D4D;transition:background .15s,color .15s}\n#cmp .tabs label:hover{color:#15181E}\n#t-best:checked~.head label[for=t-best],#t-feat:checked~.head label[for=t-feat],#t-cons:checked~.head label[for=t-cons]{background:#D73E33;color:#fff;box-shadow:0 4px 12px -4px rgba(215,62,51,.5)}\n#t-best:focus-visible~.head label[for=t-best],#t-feat:focus-visible~.head label[for=t-feat],#t-cons:focus-visible~.head label[for=t-cons]{outline:2px solid #15181E;outline-offset:2px}\n#cmp .tbl{border:1px solid #E3DCDA;border-radius:14px;overflow:hidden;background:#fff}\n#cmp .row{display:grid;grid-template-columns:52px 190px minmax(0,1fr);gap:16px;align-items:center;padding:14px 20px;border-top:1px solid #F1ECEA;transition:background .15s}\n#cmp .row:hover{background:#FDF7F6}\n#cmp .row.hd{background:#D73E33;border-top:0;padding:12px 20px}\n#cmp .row.hd div{font-size:12px;font-weight:600;color:#fff;text-transform:uppercase;letter-spacing:.06em}\n#cmp .row.pick{background:#FEF2F2}\n#cmp .n{font-size:16px;font-weight:700;color:#D73E33}\n#cmp .name{font-weight:600;font-size:16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}\n#cmp .badge{background:#D73E33;color:#fff;font-size:10px;font-weight:600;padding:2px 8px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em}\n#cmp .cell{display:none;font-size:15px;line-height:1.6;color:#353D4D}\n#cmp .chip{display:inline-block;font-size:12.5px;font-weight:500;line-height:1.3;color:#15181E;background:#F7F3F1;border:1px solid #EAE2DF;border-radius:999px;padding:4px 10px;margin:3px 6px 3px 0}\n#cmp .v-cons .chip{background:#FFF7ED;border-color:#F6DFC6}\n#cmp .muted{color:#8A8F99;font-size:13px}\n#t-best:checked~.tbl .v-best,#t-feat:checked~.tbl .v-feat,#t-cons:checked~.tbl .v-cons{display:block}\n#t-best:checked~.tbl .h-best,#t-feat:checked~.tbl .h-feat,#t-cons:checked~.tbl .h-cons{display:block}\n#cmp .hcol{display:none}\n#cmp .note{font-size:12px;color:#8A8F99;margin-top:10px}\n@media (max-width:640px){#cmp .row{grid-template-columns:36px minmax(0,1fr);gap:6px 12px;padding:14px 16px}#cmp .row .cell{grid-column:2}#cmp .row.hd .hcol{display:none!important}#cmp .tabs label{padding:6px 10px;font-size:12px}}\n</style>\n<input type=\"radio\" name=\"cmp-tab\" id=\"t-best\" checked>\n<input type=\"radio\" name=\"cmp-tab\" id=\"t-feat\">\n<input type=\"radio\" name=\"cmp-tab\" id=\"t-cons\">\n<div class=\"head\"><div class=\"ttl\">Reviews.io alternatives at a glance</div>\n<div class=\"tabs\" role=\"tablist\"><label for=\"t-best\">Best for</label><label for=\"t-feat\">Key features</label><label for=\"t-cons\">Watch out for</label></div></div>\n<div class=\"tbl\">\n<div class=\"row hd\"><div>#</div><div>Platform</div><div><span class=\"hcol h-best\">Best for</span><span class=\"hcol h-feat\">Key features</span><span class=\"hcol h-cons\">Watch out for</span></div></div>\n<div class=\"row pick\">\n<div class=\"n\">01</div>\n<div class=\"name\">Momos<span class=\"badge\">Our pick</span></div>\n<div class=\"cell v-best\">Multi-location brands that want every public review answered and unhappy reviewers won back.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">Unified Inbox</span><span class=\"chip\">Alfie, the Experience Agent</span><span class=\"chip\">Review-triggered recovery</span><span class=\"chip\">Rockie, the Intelligence Agent</span><span class=\"chip\">Location dashboards</span><span class=\"chip\">Live translation</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Multi-location focus</span><span class=\"chip\">Setup period</span></div>\n</div>\n<div class=\"row\">\n<div class=\"n\">02</div>\n<div class=\"name\">Birdeye</div>\n<div class=\"cell v-best\">Local businesses that want AI agents to request and answer reviews at every location.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">Review response agent</span><span class=\"chip\">Review generation agent</span><span class=\"chip\">Ticketing agent</span><span class=\"chip\">Reputation Score</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Large platform</span><span class=\"chip\">Set approval rules early</span></div>\n</div>\n<div class=\"row\">\n<div class=\"n\">03</div>\n<div class=\"name\">Feefo</div>\n<div class=\"cell v-best\">Brands that want verified reviews tied to each branch.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">Location Feedback</span><span class=\"chip\">Branch codes</span><span class=\"chip\">AI Replies</span><span class=\"chip\">AI Moderation</span><span class=\"chip\">Surveys and NPS</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Menus and reporting</span><span class=\"chip\">Own-review focus</span></div>\n</div>\n<div class=\"row\">\n<div class=\"n\">04</div>\n<div class=\"name\">Trustpilot</div>\n<div class=\"cell v-best\">Retailers that want a public review page for each store.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">QR Code Review Collector</span><span class=\"chip\">Automatic invitations</span><span class=\"chip\">AI replies</span><span class=\"chip\">Location comparison</span><span class=\"chip\">Bulk management</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Add-on</span><span class=\"chip\">Trustpilot-first</span></div>\n</div>\n<div class=\"row\">\n<div class=\"n\">05</div>\n<div class=\"name\">Reputation</div>\n<div class=\"cell v-best\">Auto, healthcare, real estate and banking networks with deep hierarchies.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">Review Booster</span><span class=\"chip\">AI Auto-Response</span><span class=\"chip\">Unified inbox</span><span class=\"chip\">RepScore</span><span class=\"chip\">Competitive Insights</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Enterprise scale</span><span class=\"chip\">Wide platform</span></div>\n</div>\n<div class=\"row\">\n<div class=\"n\">06</div>\n<div class=\"name\">Yext</div>\n<div class=\"cell v-best\">Very large networks that want reviews and listings in one place.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">Review generation</span><span class=\"chip\">AI drafts with approval</span><span class=\"chip\">Sentiment by location</span><span class=\"chip\">Governance</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Enterprise focus</span><span class=\"chip\">Broad scope</span></div>\n</div>\n<div class=\"row\">\n<div class=\"n\">07</div>\n<div class=\"name\">Uberall</div>\n<div class=\"cell v-best\">Franchises that need local teams to reply within brand rules.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">Per-location tone guidelines</span><span class=\"chip\">Human approval</span><span class=\"chip\">Bulk replies</span><span class=\"chip\">Review requests</span><span class=\"chip\">Location benchmarking</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Approval time</span><span class=\"chip\">Wider suite</span></div>\n</div>\n<div class=\"row\">\n<div class=\"n\">08</div>\n<div class=\"name\">Alchemer Reputation Management</div>\n<div class=\"cell v-best\">Teams that want review data and survey data side by side.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">Monitoring and alerts</span><span class=\"chip\">AI responses</span><span class=\"chip\">AI Removal Assistant</span><span class=\"chip\">Analytics</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Listings sold apart</span><span class=\"chip\">Recent acquisition</span></div>\n</div>\n<div class=\"row\">\n<div class=\"n\">09</div>\n<div class=\"name\">Synup</div>\n<div class=\"cell v-best\">Franchises and the agencies that support them.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">Live review monitoring</span><span class=\"chip\">Review generation</span><span class=\"chip\">AI-drafted replies</span><span class=\"chip\">Agency tools</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Agency tilt</span><span class=\"chip\">Lighter analytics detail</span></div>\n</div>\n</div>\n<p class=\"note\">Switch tabs to compare. Details for each tool are in its section below.</p>\n</div>\n</template>\n<template data-embed=\"agents\">\n<div id=\"bn-agents\">\n<style>\n#bn-agents,#bn-agents *{box-sizing:border-box;margin:0;padding:0}\n#bn-agents{container-type:inline-size;font-family:'Poppins',sans-serif;color:#15181E;max-width:860px;line-height:1.5}\n#bn-agents a{text-decoration:none}\n#bn-agents img{display:block;height:auto;max-width:100%}\n#bn-agents .card{display:grid;border-radius:20px;overflow:hidden;background:#fff;border:1px solid #E3DCDA}\n#bn-agents .top{padding:18px 24px 0;font-size:13px;font-weight:500;color:#353D4D}\n#bn-agents .halves{display:grid;grid-template-columns:1fr 1fr}\n#bn-agents .half{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;align-items:end;padding:16px 24px 0}\n#bn-agents .half+.half{border-left:1px dashed #E3DCDA}\n#bn-agents .half img{width:110px;transition:transform .2s}\n#bn-agents .half:hover img{transform:translateY(-4px)}\n#bn-agents .t{display:grid;gap:8px;padding-bottom:22px}\n#bn-agents .t b{font-size:18px;font-weight:600;line-height:1.3}\n#bn-agents .t span{font-size:14px;color:#353D4D;line-height:1.55}\n#bn-agents .lnk{font-size:15px;font-weight:600;color:#D73E33;width:max-content}\n#bn-agents .lnk:hover{text-decoration:underline}\n#bn-agents .al{background:linear-gradient(0deg,#FBF3E6,transparent 70%)}\n#bn-agents .ro{background:linear-gradient(0deg,#EFF2E4,transparent 70%)}\n@media (prefers-reduced-motion:reduce){#bn-agents .half img{transition:none}}\n@container (max-width:600px){#bn-agents .halves{grid-template-columns:1fr}#bn-agents .half+.half{border-left:0;border-top:1px dashed #E3DCDA}#bn-agents .half{grid-template-columns:84px minmax(0,1fr)}#bn-agents .half img{width:84px}}\n</style>\n<div class=\"card\">\n<p class=\"top\">Two AI agents for review management at every location</p>\n<div class=\"halves\">\n<div class=\"half al\"><img src=\"https://framerusercontent.com/images/t2exhITLWS76cM33xUI5e0tmZA.png?scale-down-to=512\" alt=\"Alfie\" width=\"487\" height=\"512\" loading=\"lazy\"><div class=\"t\"><b>Alfie replies to your reviews</b><span>Answers reviews and messages in your brand voice, around the clock.</span><a class=\"lnk\" href=\"https://www.momos.com/alfie\">Meet Alfie \u2192</a></div></div>\n<div class=\"half ro\"><img src=\"https://framerusercontent.com/images/yJ600agNKzLxNZar8q5bPtRhu0.png?scale-down-to=512\" alt=\"Rockie\" width=\"479\" height=\"512\" loading=\"lazy\"><div class=\"t\"><b>Rockie tells you what they say</b><span>Spots the issue at each location and what to do about it.</span><a class=\"lnk\" href=\"https://www.momos.com/rockie\">Meet Rockie \u2192</a></div></div>\n</div>\n</div>\n</div>\n</template>\n<template data-embed=\"demo\">\n<div id=\"bn-demo\">\n<style>\n#bn-demo,#bn-demo *{box-sizing:border-box;margin:0;padding:0}\n#bn-demo{container-type:inline-size;font-family:'Poppins',sans-serif;color:#15181E;max-width:860px}\n#bn-demo .card{display:grid;grid-template-columns:minmax(0,1fr) 150px;align-items:end;gap:16px;background:#FBF8F4;border:1px solid #ECE6DE;border-radius:20px;overflow:hidden;padding:28px 0 0 28px}\n#bn-demo .copy{display:grid;gap:12px;padding-bottom:28px}\n#bn-demo .tag{display:inline-block;width:max-content;background:#FFEBEB;color:#D73E33;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:6px}\n#bn-demo .h{font-size:22px;font-weight:700;line-height:1.25;letter-spacing:-.01em}\n#bn-demo .p{font-size:15px;line-height:1.6;color:#353D4D;max-width:520px}\n#bn-demo .btn{display:inline-flex;align-items:center;gap:10px;background:#D73E33;color:#fff;font-weight:600;font-size:15px;padding:10px 10px 10px 18px;border-radius:12px;box-shadow:0 6px 18px -6px rgba(215,62,51,.55);width:max-content;text-decoration:none;transition:transform .15s,background .15s}\n#bn-demo .btn i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#fff;color:#D73E33;font-style:normal;font-size:14px}\n#bn-demo .btn:hover{transform:translateY(-1px);background:#b83029}\n#bn-demo img{display:block;width:150px;height:auto;transform:scaleX(-1)}\n@media (prefers-reduced-motion:reduce){#bn-demo .btn{transition:none}}\n@container (max-width:560px){#bn-demo .card{grid-template-columns:1fr;padding:24px 24px 0}#bn-demo img{width:110px;justify-self:end}}\n</style>\n<div class=\"card\">\n<div class=\"copy\">\n<span class=\"tag\">See it on your data</span>\n<p class=\"h\">Reply to every review at every location, without adding headcount</p>\n<p class=\"p\">Book a demo to see AI review replies, real-time alerts and location dashboards on your own reviews.</p>\n<a class=\"btn\" href=\"https://www.momos.com/book-a-demo\">Book a demo <i>\u2192</i></a>\n</div>\n<img src=\"https://framerusercontent.com/images/t2exhITLWS76cM33xUI5e0tmZA.png?scale-down-to=512\" alt=\"Alfie by Momos\" width=\"487\" height=\"512\" loading=\"lazy\">\n</div>\n</div>\n</template>",
+ "embeds": "<template data-embed=\"keyTakeaways\">\n<div id=\"key-takeaways\">\n<style>\n#key-takeaways,#key-takeaways *{box-sizing:border-box;margin:0;padding:0}\n#key-takeaways{font-family:'Poppins',sans-serif;background:#FDF7F6;border:1px solid #F4DEDB;border-left:4px solid #D73E33;border-radius:12px;padding:24px 28px;max-width:860px}\n#key-takeaways .t{font-size:13px;font-weight:600;color:#D73E33;text-transform:uppercase;letter-spacing:1.2px;margin-bottom:14px}\n#key-takeaways ul{list-style:none;display:grid;gap:12px}\n#key-takeaways li{position:relative;padding-left:30px;font-size:17px;line-height:1.6;color:#15181E}\n#key-takeaways li::before{content:\"\";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:#D73E33}\n#key-takeaways li::after{content:\"\";position:absolute;left:6px;top:9px;width:5px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}\n@media (max-width:600px){#key-takeaways{padding:20px}#key-takeaways li{font-size:16px}}\n</style>\n<div class=\"t\">Key takeaways</div>\n<ul>\n<li>REVIEWS.io is an ecommerce review platform, and its parent AppHub rebranded as Clearer.io while the product kept its name.</li>\n<li>Some G2 and Capterra reviewers report slow support and errors when moving reviews.</li>\n<li>Feefo and Trustpilot are the closest swaps for verified, per-branch review collection.</li>\n<li>Birdeye, Uberall, Yext and Reputation are built to manage public reviews across many locations.</li>\n<li>Momos says its AI delivers a 100% response rate, and it can trigger recovery that checks whether the fix worked.</li>\n</ul>\n</div>\n</template>\n<template data-embed=\"compare\">\n<div id=\"cmp\">\n<style>\n#cmp,#cmp *{box-sizing:border-box;margin:0;padding:0}\n#cmp{font-family:'Poppins',sans-serif;color:#15181E;width:100%}\n#cmp input{position:absolute;opacity:0;pointer-events:none}\n#cmp .tabs{display:inline-flex;flex-wrap:wrap;gap:4px;background:#F5EFEC;border:1px solid #E3DCDA;border-radius:999px;padding:4px;margin-bottom:12px}\n#cmp .tabs label{cursor:pointer;font-size:13px;font-weight:500;padding:7px 14px;border-radius:999px;color:#353D4D;transition:background .15s,color .15s}\n#t-not:checked~.tabs label[for=t-not],#t-feat:checked~.tabs label[for=t-feat],#t-cons:checked~.tabs label[for=t-cons]{background:#D73E33;color:#fff}\n#t-not:focus-visible~.tabs label[for=t-not],#t-feat:focus-visible~.tabs label[for=t-feat],#t-cons:focus-visible~.tabs label[for=t-cons]{outline:2px solid #15181E;outline-offset:2px}\n#cmp .wrap{border:1px solid #E5E7EB;border-radius:12px;overflow:hidden}\n#cmp table{width:100%;border-collapse:collapse;font-size:16px}\n#cmp thead tr{background:#D73E33}\n#cmp th{text-align:left;padding:14px 20px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#fff}\n#cmp th:first-child{width:56px}\n#cmp td{padding:16px 20px;vertical-align:middle}\n#cmp td.n{font-size:15px;font-weight:600;color:#D73E33}\n#cmp tr.pick td.n{font-weight:700}\n#cmp td.p a{color:#15181E;font-weight:500;text-decoration:underline;text-underline-offset:2px}\n#cmp tr.pick td.p a{font-weight:600}\n#cmp td.p{white-space:nowrap}\n#cmp .badge{background:#D73E33;color:#fff;font-size:10px;font-weight:600;padding:2px 8px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em;margin-left:8px;vertical-align:middle}\n#cmp td.c{font-size:16px;line-height:1.6;color:#15181E}\n#cmp .v-not,#cmp .v-feat,#cmp .v-cons,#cmp .h-not,#cmp .h-feat,#cmp .h-cons{display:none}\n#t-not:checked~.wrap .v-not,#t-feat:checked~.wrap .v-feat,#t-cons:checked~.wrap .v-cons,#t-not:checked~.wrap .h-not,#t-feat:checked~.wrap .h-feat,#t-cons:checked~.wrap .h-cons{display:inline}\n@media (max-width:640px){#cmp .tabs{border-radius:14px}#cmp .tabs label{padding:6px 10px;font-size:12px}#cmp th,#cmp td{padding:12px 12px}#cmp th:first-child{width:40px}#cmp td.p{white-space:normal}#cmp .badge{display:inline-block;margin:4px 0 0}#cmp td.c{font-size:15px}}\n</style>\n<input type=\"radio\" name=\"cmp-tab\" id=\"t-not\" checked>\n<input type=\"radio\" name=\"cmp-tab\" id=\"t-feat\">\n<input type=\"radio\" name=\"cmp-tab\" id=\"t-cons\">\n<div class=\"tabs\" role=\"tablist\" aria-label=\"Compare REVIEWS.io alternatives\"><label for=\"t-not\">Notable for</label><label for=\"t-feat\">Key features</label><label for=\"t-cons\">Watch out for</label></div>\n<div class=\"wrap\">\n<table>\n<thead><tr><th>#</th><th>Platform</th><th><span class=\"h-not\">Notable For</span><span class=\"h-feat\">Key Features</span><span class=\"h-cons\">Watch Out For</span></th></tr></thead>\n<tbody>\n<tr style=\"background:#FEF2F2;border-bottom:1px solid #FECACA\" class=\"pick\">\n<td class=\"n\">01</td>\n<td class=\"p\"><a href=\"#th-3\">Momos</a><span class=\"badge\">Best Pick</span></td>\n<td class=\"c\"><span class=\"v-not\">AI Review Replies \u00b7 Multi-Location Recovery</span><span class=\"v-feat\">Unified Inbox \u00b7 Alfie, the Experience Agent \u00b7 Review-triggered recovery \u00b7 Rockie, the Intelligence Agent \u00b7 Location dashboards and live translation</span><span class=\"v-cons\">Multi-location focus \u00b7 Setup period \u00b7 No free trial</span></td>\n</tr>\n<tr style=\"background:#fff;border-bottom:1px solid #F3F4F6\">\n<td class=\"n\">02</td>\n<td class=\"p\"><a href=\"#th-4\">Birdeye</a></td>\n<td class=\"c\"><span class=\"v-not\">AI Review Agents \u00b7 Local Business</span><span class=\"v-feat\">Review response agent \u00b7 Review generation agent \u00b7 Ticketing agent \u00b7 Reputation Score \u00b7 Enterprise controls</span><span class=\"v-cons\">Large platform \u00b7 Set approval rules early \u00b7 Lots of moving parts</span></td>\n</tr>\n<tr style=\"background:#FAFAFA;border-bottom:1px solid #F3F4F6\">\n<td class=\"n\">03</td>\n<td class=\"p\"><a href=\"#th-5\">Feefo</a></td>\n<td class=\"c\"><span class=\"v-not\">Verified Reviews \u00b7 Branch Codes</span><span class=\"v-feat\">Location Feedback \u00b7 Branch codes \u00b7 AI Replies \u00b7 AI Moderation \u00b7 Surveys and NPS</span><span class=\"v-cons\">Menus and reporting \u00b7 Integration help \u00b7 Own-review focus</span></td>\n</tr>\n<tr style=\"background:#fff;border-bottom:1px solid #F3F4F6\">\n<td class=\"n\">04</td>\n<td class=\"p\"><a href=\"#th-6\">Trustpilot</a></td>\n<td class=\"c\"><span class=\"v-not\">Public Store Profiles \u00b7 Fake Review Detection</span><span class=\"v-feat\">QR Code Review Collector \u00b7 Automatic invitations \u00b7 AI replies \u00b7 Location comparison \u00b7 Bulk management</span><span class=\"v-cons\">Add-on \u00b7 Trustpilot-first \u00b7 Public by design</span></td>\n</tr>\n<tr style=\"background:#FAFAFA;border-bottom:1px solid #F3F4F6\">\n<td class=\"n\">05</td>\n<td class=\"p\"><a href=\"#th-7\">Reputation</a></td>\n<td class=\"c\"><span class=\"v-not\">Location Hierarchies &amp; RepScore</span><span class=\"v-feat\">Review Booster \u00b7 AI Auto-Response \u00b7 Unified inbox \u00b7 RepScore \u00b7 Competitive Insights</span><span class=\"v-cons\">Enterprise scale \u00b7 Wide platform \u00b7 Drafts need a person</span></td>\n</tr>\n<tr style=\"background:#fff;border-bottom:1px solid #F3F4F6\">\n<td class=\"n\">06</td>\n<td class=\"p\"><a href=\"#th-8\">Yext</a></td>\n<td class=\"c\"><span class=\"v-not\">Reviews &amp; Listings At Scale</span><span class=\"v-feat\">Review generation \u00b7 AI drafts with approval \u00b7 Sentiment by location \u00b7 Governance \u00b7 Scout app</span><span class=\"v-cons\">Enterprise focus \u00b7 Broad scope \u00b7 Rules take work</span></td>\n</tr>\n<tr style=\"background:#FAFAFA;border-bottom:1px solid #F3F4F6\">\n<td class=\"n\">07</td>\n<td class=\"p\"><a href=\"#th-9\">Uberall</a></td>\n<td class=\"c\"><span class=\"v-not\">Franchise Brand Voice &amp; Approvals</span><span class=\"v-feat\">Per-location tone guidelines \u00b7 Human approval \u00b7 Bulk replies \u00b7 Review requests \u00b7 Location benchmarking</span><span class=\"v-cons\">Approval time \u00b7 Wider suite \u00b7 Guidelines take work</span></td>\n</tr>\n<tr style=\"background:#fff;border-bottom:1px solid #F3F4F6\">\n<td class=\"n\">08</td>\n<td class=\"p\"><a href=\"#th-10\">Alchemer Reputation Management</a></td>\n<td class=\"c\"><span class=\"v-not\">Reviews &amp; Survey Data</span><span class=\"v-feat\">Monitoring and alerts \u00b7 AI responses \u00b7 AI Removal Assistant \u00b7 Analytics \u00b7 AI sentiment analysis</span><span class=\"v-cons\">Listings sold apart \u00b7 Recent acquisition \u00b7 Survey tilt</span></td>\n</tr>\n<tr style=\"background:#FAFAFA;border-bottom:1px solid #F3F4F6\">\n<td class=\"n\">09</td>\n<td class=\"p\"><a href=\"#th-11\">Synup</a></td>\n<td class=\"c\"><span class=\"v-not\">Franchise &amp; Agency Tools</span><span class=\"v-feat\">Live review monitoring \u00b7 Review generation \u00b7 AI-drafted replies \u00b7 Approval before posting \u00b7 Agency tools</span><span class=\"v-cons\">Agency tilt \u00b7 Lighter analytics detail \u00b7 Approval time</span></td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>\n</template>\n<template data-embed=\"agents\">\n<div id=\"bn-agents\">\n<style>\n#bn-agents,#bn-agents *{box-sizing:border-box;margin:0;padding:0}\n#bn-agents{container-type:inline-size;font-family:'Poppins',sans-serif;color:#15181E;max-width:860px;line-height:1.5}\n#bn-agents a{text-decoration:none}\n#bn-agents img{display:block;height:auto;max-width:100%}\n#bn-agents .card{display:grid;border-radius:20px;overflow:hidden;background:#fff;border:1px solid #E3DCDA}\n#bn-agents .top{padding:18px 24px 0;font-size:13px;font-weight:500;color:#353D4D}\n#bn-agents .halves{display:grid;grid-template-columns:1fr 1fr}\n#bn-agents .half{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;align-items:end;padding:16px 24px 0}\n#bn-agents .half+.half{border-left:1px dashed #E3DCDA}\n#bn-agents .half img{width:110px;transition:transform .2s}\n#bn-agents .half:hover img{transform:translateY(-4px)}\n#bn-agents .t{display:grid;gap:8px;padding-bottom:22px}\n#bn-agents .t b{font-size:18px;font-weight:600;line-height:1.3}\n#bn-agents .t span{font-size:14px;color:#353D4D;line-height:1.55}\n#bn-agents .lnk{font-size:15px;font-weight:600;color:#D73E33;width:max-content}\n#bn-agents .lnk:hover{text-decoration:underline}\n#bn-agents .al{background:linear-gradient(0deg,#FBF3E6,transparent 70%)}\n#bn-agents .ro{background:linear-gradient(0deg,#EFF2E4,transparent 70%)}\n@media (prefers-reduced-motion:reduce){#bn-agents .half img{transition:none}}\n@container (max-width:600px){#bn-agents .halves{grid-template-columns:1fr}#bn-agents .half+.half{border-left:0;border-top:1px dashed #E3DCDA}#bn-agents .half{grid-template-columns:84px minmax(0,1fr)}#bn-agents .half img{width:84px}}\n</style>\n<div class=\"card\">\n<p class=\"top\">Two AI agents for review management at every location</p>\n<div class=\"halves\">\n<div class=\"half al\"><img src=\"https://framerusercontent.com/images/t2exhITLWS76cM33xUI5e0tmZA.png?scale-down-to=512\" alt=\"Alfie\" width=\"487\" height=\"512\" loading=\"lazy\"><div class=\"t\"><b>Alfie replies to your reviews</b><span>Answers reviews and messages in your brand voice, around the clock.</span><a class=\"lnk\" href=\"https://www.momos.com/alfie\">Meet Alfie \u2192</a></div></div>\n<div class=\"half ro\"><img src=\"https://framerusercontent.com/images/yJ600agNKzLxNZar8q5bPtRhu0.png?scale-down-to=512\" alt=\"Rockie\" width=\"479\" height=\"512\" loading=\"lazy\"><div class=\"t\"><b>Rockie tells you what they say</b><span>Spots the issue at each location and what to do about it.</span><a class=\"lnk\" href=\"https://www.momos.com/rockie\">Meet Rockie \u2192</a></div></div>\n</div>\n</div>\n</div>\n</template>\n<template data-embed=\"demo\">\n<div id=\"bn-demo\">\n<style>\n#bn-demo,#bn-demo *{box-sizing:border-box;margin:0;padding:0}\n#bn-demo{container-type:inline-size;font-family:'Poppins',sans-serif;color:#15181E;max-width:860px}\n#bn-demo .card{display:grid;grid-template-columns:minmax(0,1fr) 150px;align-items:end;gap:16px;background:#FBF8F4;border:1px solid #ECE6DE;border-radius:20px;overflow:hidden;padding:28px 0 0 28px}\n#bn-demo .copy{display:grid;gap:12px;padding-bottom:28px}\n#bn-demo .tag{display:inline-block;width:max-content;background:#FFEBEB;color:#D73E33;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:6px}\n#bn-demo .h{font-size:22px;font-weight:700;line-height:1.25;letter-spacing:-.01em}\n#bn-demo .p{font-size:15px;line-height:1.6;color:#353D4D;max-width:520px}\n#bn-demo .btn{display:inline-flex;align-items:center;gap:10px;background:#D73E33;color:#fff;font-weight:600;font-size:15px;padding:10px 10px 10px 18px;border-radius:12px;box-shadow:0 6px 18px -6px rgba(215,62,51,.55);width:max-content;text-decoration:none;transition:transform .15s,background .15s}\n#bn-demo .btn i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#fff;color:#D73E33;font-style:normal;font-size:14px}\n#bn-demo .btn:hover{transform:translateY(-1px);background:#b83029}\n#bn-demo img{display:block;width:150px;height:auto;transform:scaleX(-1)}\n@media (prefers-reduced-motion:reduce){#bn-demo .btn{transition:none}}\n@container (max-width:560px){#bn-demo .card{grid-template-columns:1fr;padding:24px 24px 0}#bn-demo img{width:110px;justify-self:end}}\n</style>\n<div class=\"card\">\n<div class=\"copy\">\n<span class=\"tag\">See it on your data</span>\n<p class=\"h\">Reply to every review at every location, without adding headcount</p>\n<p class=\"p\">Book a demo to see AI review replies, real-time alerts and location dashboards on your own reviews.</p>\n<a class=\"btn\" href=\"https://www.momos.com/book-a-demo\">Book a demo <i>\u2192</i></a>\n</div>\n<img src=\"https://framerusercontent.com/images/t2exhITLWS76cM33xUI5e0tmZA.png?scale-down-to=512\" alt=\"Alfie by Momos\" width=\"487\" height=\"512\" loading=\"lazy\">\n</div>\n</div>\n</template>",
  "tools": [
   {
    "name": "Momos",
+   "notable": "AI Review Replies \u00b7 Multi-Location Recovery",
    "features": [
     "Unified Inbox",
     "Alfie, the Experience Agent",
     "Review-triggered recovery",
     "Rockie, the Intelligence Agent",
-    "Location dashboards",
-    "Live translation"
+    "Location dashboards and live translation"
    ],
    "cons": [
     "Multi-location focus",
-    "Setup period"
+    "Setup period",
+    "No free trial"
    ],
-   "best": "Multi-location brands that want every public review answered and unhappy reviewers won back.",
+   "anchor": "#th-3",
    "image": "momos"
   },
   {
    "name": "Birdeye",
+   "notable": "AI Review Agents \u00b7 Local Business",
    "features": [
     "Review response agent",
     "Review generation agent",
     "Ticketing agent",
-    "Reputation Score"
+    "Reputation Score",
+    "Enterprise controls"
    ],
    "cons": [
     "Large platform",
-    "Set approval rules early"
+    "Set approval rules early",
+    "Lots of moving parts"
    ],
-   "best": "Local businesses that want AI agents to request and answer reviews at every location.",
+   "anchor": "#th-4",
    "image": "https://raw.githubusercontent.com/dev-momos-marketing/blog-automation/main/posts/images/homepages/birdeye.jpg"
   },
   {
    "name": "Feefo",
+   "notable": "Verified Reviews \u00b7 Branch Codes",
    "features": [
     "Location Feedback",
     "Branch codes",
@@ -44,13 +49,15 @@
    ],
    "cons": [
     "Menus and reporting",
+    "Integration help",
     "Own-review focus"
    ],
-   "best": "Brands that want verified reviews tied to each branch.",
+   "anchor": "#th-5",
    "image": "https://raw.githubusercontent.com/dev-momos-marketing/blog-automation/main/posts/images/homepages/feefo.jpg"
   },
   {
    "name": "Trustpilot",
+   "notable": "Public Store Profiles \u00b7 Fake Review Detection",
    "features": [
     "QR Code Review Collector",
     "Automatic invitations",
@@ -60,13 +67,15 @@
    ],
    "cons": [
     "Add-on",
-    "Trustpilot-first"
+    "Trustpilot-first",
+    "Public by design"
    ],
-   "best": "Retailers that want a public review page for each store.",
+   "anchor": "#th-6",
    "image": "https://raw.githubusercontent.com/dev-momos-marketing/blog-automation/main/posts/images/homepages/trustpilot.jpg"
   },
   {
    "name": "Reputation",
+   "notable": "Location Hierarchies & RepScore",
    "features": [
     "Review Booster",
     "AI Auto-Response",
@@ -76,28 +85,33 @@
    ],
    "cons": [
     "Enterprise scale",
-    "Wide platform"
+    "Wide platform",
+    "Drafts need a person"
    ],
-   "best": "Auto, healthcare, real estate and banking networks with deep hierarchies.",
+   "anchor": "#th-7",
    "image": "https://raw.githubusercontent.com/dev-momos-marketing/blog-automation/main/posts/images/homepages/reputation.jpg"
   },
   {
    "name": "Yext",
+   "notable": "Reviews & Listings At Scale",
    "features": [
     "Review generation",
     "AI drafts with approval",
     "Sentiment by location",
-    "Governance"
+    "Governance",
+    "Scout app"
    ],
    "cons": [
     "Enterprise focus",
-    "Broad scope"
+    "Broad scope",
+    "Rules take work"
    ],
-   "best": "Very large networks that want reviews and listings in one place.",
+   "anchor": "#th-8",
    "image": "https://raw.githubusercontent.com/dev-momos-marketing/blog-automation/main/posts/images/homepages/yext.jpg"
   },
   {
    "name": "Uberall",
+   "notable": "Franchise Brand Voice & Approvals",
    "features": [
     "Per-location tone guidelines",
     "Human approval",
@@ -107,39 +121,46 @@
    ],
    "cons": [
     "Approval time",
-    "Wider suite"
+    "Wider suite",
+    "Guidelines take work"
    ],
-   "best": "Franchises that need local teams to reply within brand rules.",
+   "anchor": "#th-9",
    "image": "https://raw.githubusercontent.com/dev-momos-marketing/blog-automation/main/posts/images/homepages/uberall.jpg"
   },
   {
    "name": "Alchemer Reputation Management",
+   "notable": "Reviews & Survey Data",
    "features": [
     "Monitoring and alerts",
     "AI responses",
     "AI Removal Assistant",
-    "Analytics"
+    "Analytics",
+    "AI sentiment analysis"
    ],
    "cons": [
     "Listings sold apart",
-    "Recent acquisition"
+    "Recent acquisition",
+    "Survey tilt"
    ],
-   "best": "Teams that want review data and survey data side by side.",
+   "anchor": "#th-10",
    "image": "https://raw.githubusercontent.com/dev-momos-marketing/blog-automation/main/posts/images/homepages/alchemer.jpg"
   },
   {
    "name": "Synup",
+   "notable": "Franchise & Agency Tools",
    "features": [
     "Live review monitoring",
     "Review generation",
     "AI-drafted replies",
+    "Approval before posting",
     "Agency tools"
    ],
    "cons": [
     "Agency tilt",
-    "Lighter analytics detail"
+    "Lighter analytics detail",
+    "Approval time"
    ],
-   "best": "Franchises and the agencies that support them.",
+   "anchor": "#th-11",
    "image": "https://raw.githubusercontent.com/dev-momos-marketing/blog-automation/main/posts/images/homepages/synup.jpg"
   }
  ]

@@ -168,7 +168,7 @@ Yext differs from Birdeye in where it starts. Its strength is keeping provider, 
 
 [Swell](https://www.swellcx.com) (SwellCX) is a reputation and feedback platform built for multi-location healthcare groups, such as MSOs, DSOs and consolidated practices. It covers dental, vision, dermatology, orthopedics, urgent care, med spas, veterinary and more.
 
-Swell is narrower than Birdeye and goes deeper on healthcare. Its AI agent sends review invites after each visit through your EHR or PMS, drafts replies that Swell calls HIPAA-compliant, and routes reviews that mention safety, billing or HIPAA to the right manager as a ticket.
+Swell is narrower than Birdeye and goes deeper on healthcare. Its AI agent sends review invites after each visit through your EHR or PMS, drafts replies, and routes reviews that mention safety, billing or HIPAA to the right manager as a ticket.
 
 **Key features**
 

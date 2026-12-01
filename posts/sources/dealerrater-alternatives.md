@@ -53,3 +53,15 @@ All URLs checked 2026-12-01.
 - Digital Air Strike: social and advertising heavy; left out under the no-social rule.
 - Old dealer-forum complaints about DealerRater (review delays, 24-month scoring) were years old and left out.
 - No vendor page confirmed DealerRater or Cars.com review monitoring except Widewail Signal's routing example, so the post tells readers to confirm coverage.
+
+## Added in the 2026-12-01 rewrite (house-style version)
+- https://www.widewail.com/signal (re-checked with WebFetch: "CDK is connected at launch"; requests "send automatically after a deal or repair order closes"; text "credits the salesperson who helped them"; routing step shows Google and DealerRater; "Smart routing to the right rooftop's profile"; optional incentives with "prize tracking and abuse prevention", used for the incentives caution)
+- https://www.demandhub.co/products/ai-review-coordinator/automotive/ (re-checked with WebFetch: DMS connection with no DMS named; only Google named; AI Review Responder; AI-powered sentiment analysis tracks trends and common themes; review widget; AI BDC Agent replies "in your dealership's tone and style"; Web Chat; Kia, GM, Cadillac in Partners menu; no named customers; no multi-location features)
+- https://reputation.com/solutions/industries/automotive (15+ years in automotive; Kia UK rating 4.2 to 4.6; already verified in sources/birdeye-alternatives-for-auto-dealerships.md)
+- https://www.capterra.com/p/167624/Reputation-com/reviews/ (Reputation reviewer theme via sources/reputation-alternatives.md: big product can feel overwhelming to learn)
+- https://www.capterra.com/p/164285/Podium/reviews/ (Podium reviewer themes via sources/reputation-alternatives.md: ease of use praised; slow or hard-to-reach support)
+- https://www.capterra.com/p/152997/BirdEye/reviews/ and https://www.g2.com/products/birdeye/reviews (Birdeye reviewer themes via sources/birdeye-alternatives-for-auto-dealerships.md: support and ease of use praised; learning curve, integrations that stop syncing)
+- https://inmoment.com/automotive/ (page does not name DealerRater or Cars.com, per the existing "Not used" note above)
+- https://support.google.com/contributionpolicy/answer/7400114 (Google policy: no incentives for posting or changing reviews, no selective solicitation of positive reviews)
+- https://www.momos.com/product/unified-inbox, https://www.momos.com/alfie, https://www.momos.com/product/customer-recovery (internal links required by the brief; Momos facts still come only from the brief)
+- Changed in rewrite: the Momos "Site coverage" con moved into the Momos paragraph and FAQ (the brief limits Momos cons to its list); "including auto dealer groups" dropped from the Momos description because the approved Momos facts only say "multi-location brands in every industry".

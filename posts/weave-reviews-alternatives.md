@@ -48,7 +48,7 @@ With all those criteria laid out, here's our list of the 8 best Weave Reviews al
 
 [Momos](https://www.momos.com) is an AI platform that helps brands with many locations reply to every review, see patterns by location, and win back unhappy customers. Its [AI Review Manager](https://www.momos.com/product/ai-review-manager) sends brand-approved replies, and Momos says it delivers a 100% response rate.
 
-Momos started with restaurant chains and now serves multi-location brands in every industry, including healthcare groups. Weave Reviews is one module in a front-office suite, while Momos is built for the review workload of a brand with many locations. Its proof points so far are restaurant brands: Potbelly, for example, manages reviews, cases and customer messages for 472 locations in Momos. As with every vendor here, ask Momos for its HIPAA terms and a signed business associate agreement (BAA) before any patient data flows into it.
+Momos started with restaurant chains and now serves multi-location brands in every industry. Weave Reviews is one module in a front-office suite, while Momos is built for the review workload of a brand with many locations. Its proof points so far are restaurant brands: Potbelly, for example, manages reviews, cases and customer messages for 472 locations in Momos. As with every vendor here, ask Momos for its HIPAA terms and a signed business associate agreement (BAA) before any patient data flows into it.
 
 **Key features**
 
@@ -79,7 +79,7 @@ See how it fits your practices: book a demo on the [Momos website](https://www.m
 
 [Swell](https://www.swellcx.com) is a reputation management and patient experience platform for healthcare groups with many locations, in every specialty. After each visit, Swell texts or emails the patient a review request and a short private survey, triggered by connections to practice management and EHR systems such as Dentrix, Open Dental, athenahealth, eClinicalWorks and Nextech.
 
-Swell serves dental groups and DSOs, orthodontics, dermatology, eye care, urgent care and other specialties, and its logos include Smile Doctors, MB2 Dental and Specialty1 Partners. Compared with Weave Reviews, Swell focuses on reputation and patient experience. Swell says on its site that it is HIPAA compliant and SOC 2 Type II certified, and it says it signs a business associate agreement (BAA) with healthcare customers.
+Swell serves dental groups and DSOs, orthodontics, dermatology, eye care, urgent care and other specialties, and its logos include Smile Doctors, MB2 Dental and Specialty1 Partners. Compared with Weave Reviews, Swell focuses on reputation and patient experience. Swell says on its site that it signs a business associate agreement (BAA) with healthcare customers and has completed a SOC 2 Type II examination.
 
 **Key features**
 
@@ -306,6 +306,6 @@ Swell and rater8 are built only for healthcare. Reputation and Birdeye suit larg
 
 - Weave Reviews is one module in a broader patient communication suite and names Google and Facebook as its review sites.
 - Capterra reviewers with several offices mention switching between offices and limited reporting.
-- Swell, rater8, Birdeye and Reputation state HIPAA compliance on their own sites; ask every vendor, Momos included, for HIPAA terms and a BAA.
+- rater8, Birdeye and Reputation state HIPAA compliance on their own sites, and Swell says it signs a BAA; ask every vendor, Momos included, for HIPAA terms and a BAA.
 - Momos adds AI replies on every review and a review-triggered recovery flow, though its case studies so far are mostly restaurant brands.
 - Test group roll-up reports and EHR triggers before you switch.

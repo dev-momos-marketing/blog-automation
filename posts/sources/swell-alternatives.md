@@ -54,3 +54,6 @@ Note for reviewers: G2, Capterra, GetApp, Software Advice and TrustRadius pages 
 
 ## Google review policy
 - https://support.google.com/contributionpolicy/answer/7400114 (checked 2026-12-01: businesses may not offer incentives for reviews, discourage negative reviews or selectively solicit positive reviews; used in FAQ)
+
+## Note added 2026-12-01
+- swellcx.com no longer shows the text "Swell is HIPAA compliant and SOC 2 Type II certified". It now says Swell signs a BAA with healthcare customers and has completed a SOC 2 Type II examination. Posts were updated to that wording.

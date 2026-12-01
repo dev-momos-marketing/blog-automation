@@ -136,7 +136,7 @@ def compare(tools, subject):
 #cmp td.c{{font-size:16px;line-height:1.6;color:#15181E}}
 #cmp .v-not,#cmp .v-feat,#cmp .v-cons,#cmp .h-not,#cmp .h-feat,#cmp .h-cons{{display:none}}
 #t-not:checked~.wrap .v-not,#t-feat:checked~.wrap .v-feat,#t-cons:checked~.wrap .v-cons,#t-not:checked~.wrap .h-not,#t-feat:checked~.wrap .h-feat,#t-cons:checked~.wrap .h-cons{{display:inline}}
-@media (max-width:640px){{#cmp th,#cmp td{{padding:12px 12px}}#cmp th:first-child{{width:40px}}#cmp td.p{{white-space:normal}}#cmp .badge{{display:inline-block;margin:4px 0 0}}#cmp td.c{{font-size:15px}}}}
+@media (max-width:640px){{#cmp .tabs{{border-radius:14px}}#cmp .tabs label{{padding:6px 10px;font-size:12px}}#cmp th,#cmp td{{padding:12px 12px}}#cmp th:first-child{{width:40px}}#cmp td.p{{white-space:normal}}#cmp .badge{{display:inline-block;margin:4px 0 0}}#cmp td.c{{font-size:15px}}}}
 </style>
 <input type="radio" name="cmp-tab" id="t-not" checked>
 <input type="radio" name="cmp-tab" id="t-feat">

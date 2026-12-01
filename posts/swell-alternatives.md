@@ -38,7 +38,7 @@ A good alternative should handle four things:
 - **Recover unhappy patients:** A bad review should reach the local team fast, with a clear path to follow up and fix the problem.
 - **Act on patterns:** Reports by region, clinic and provider should show what patients praise and what keeps going wrong.
 
-One more thing before the list. Swell, RepuGen, rater8 and Birdeye each state on their own sites that they are HIPAA compliant. Treat any vendor's website claim, ours included, as a starting point. Ask every vendor on this list, Momos included, for its HIPAA terms and a signed business associate agreement (BAA) before you send it patient data.
+One more thing before the list. RepuGen, rater8 and Birdeye each state on their own sites that they are HIPAA compliant, and Swell says it signs a BAA with healthcare customers. Treat any vendor's website claim, ours included, as a starting point. Ask every vendor on this list, Momos included, for its HIPAA terms and a signed business associate agreement (BAA) before you send it patient data.
 
 ## The 9 Best Swell Alternatives You Should Know
 

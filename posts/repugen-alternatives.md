@@ -38,7 +38,7 @@ A good alternative should handle four things:
 - **Recover unhappy patients:** A bad review should reach the local team quickly, with a way to follow up and fix the issue.
 - **Act on patterns:** Reports should show what patients say at each office, so you can fix the same problem everywhere it shows up.
 
-A word on HIPAA before the list. RepuGen calls itself "HIPAA-compliant healthcare reputation management software," and Swell, rater8 and Birdeye make similar claims on their sites. Treat those as starting points. Ask every vendor on this list, Momos included, for written HIPAA terms and a signed business associate agreement (BAA) before any patient data changes hands.
+A word on HIPAA before the list. RepuGen calls itself "HIPAA-compliant healthcare reputation management software," rater8 and Birdeye make similar claims on their sites, and Swell says it signs a BAA with healthcare customers. Treat those as starting points. Ask every vendor on this list, Momos included, for written HIPAA terms and a signed business associate agreement (BAA) before any patient data changes hands.
 
 ## The 8 Best RepuGen Alternatives You Should Know
 
@@ -81,7 +81,7 @@ See how it would work across your practices on the [Momos website](https://www.m
 
 [Swell](https://www.swellcx.com) (SwellCX) is an AI reputation and patient experience platform for multi-location healthcare groups. It sends review invites through the EHR after appointments, drafts replies in brand voice, and reports from provider to clinic to brand to region.
 
-It targets DSOs, MSOs and private equity backed specialty groups in dental, vision, dermatology, orthopedics, med spa, veterinary, behavioral health and more. Its FAQ says "Swell is HIPAA compliant and SOC 2 Type II certified." RepuGen mostly serves small and mid-sized practices, while Swell is built for larger groups with many brands and layers of reporting.
+It targets DSOs, MSOs and private equity backed specialty groups in dental, vision, dermatology, orthopedics, med spa, veterinary, behavioral health and more. Swell says it signs a BAA with healthcare customers and has completed a SOC 2 Type II examination. RepuGen mostly serves small and mid-sized practices, while Swell is built for larger groups with many brands and layers of reporting.
 
 **Key features**
 

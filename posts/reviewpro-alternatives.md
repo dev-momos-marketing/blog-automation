@@ -44,7 +44,7 @@ With all those criteria laid out, here's our list of the 9 best ReviewPro altern
 
 ## 1. Momos
 
-<!-- notable: AI Review Replies · Trend Answers On Demand -->
+<!-- notable: AI Review Replies · On-Demand Trends -->
 
 [Momos](https://www.momos.com) gives brands with many locations an AI team for their reviews. Its [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes brand-approved replies, and Momos says it delivers a 100% response rate. Its [Unified Inbox](https://www.momos.com/product/unified-inbox) brings reviews from every location and channel into one place, with AI tagging, categorization and real-time alerts.
 
