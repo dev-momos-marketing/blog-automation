@@ -7,7 +7,7 @@ author: Vincent Nguyen
 featured: false
 ---
 
-Birdeye is an AI platform for multi-location businesses. It sells three AI "coworkers": Jay for marketing tasks like reviews and listings, Myna for front desk work like appointments and insurance verification, and Robin for surveys and reporting. Healthcare and dental are both on its industry list, so plenty of clinics and practice groups use it.
+Birdeye is an AI platform for multi-location businesses. It sells three AI "coworkers": Jay for marketing tasks like reviews and listings, Myna for front desk work like appointments and insurance verification, and Robin for surveys and reporting. Healthcare and dental are both on its industry list.
 
 Teams still shop around. On G2 and Capterra, Birdeye reviewers often praise its support and ease of use. The complaints that come up include a learning curve at the start, a dashboard some find confusing, integrations that stop syncing, and review requests that don't always deliver for every user. Healthcare teams add their own questions on top: Will the vendor sign a business associate agreement (BAA)? Can review requests fire from the EHR? Can you see ratings by provider as well as by clinic?
 

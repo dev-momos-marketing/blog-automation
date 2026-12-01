@@ -7,7 +7,7 @@ author: Vincent Nguyen
 featured: false
 ---
 
-Birdeye is an AI platform for multi-location businesses. It offers AI "coworkers" for marketing, front desk work and customer experience, and its reviews tools help businesses collect and reply to reviews. Automotive is one of the industries on its homepage menu, and many dealerships use it for Google reviews.
+Birdeye is an AI platform for multi-location businesses. It offers AI "coworkers" for marketing, front desk work and customer experience, and its reviews tools help businesses collect and reply to reviews. Automotive is one of the industries on its homepage menu.
 
 Dealers still compare options. On G2 and Capterra, Birdeye reviewers praise its support and ease of use. The complaints that show up include a learning curve, a dashboard some find confusing, integrations that stop syncing, and review requests that don't deliver for every user. A broken sync hurts more at a dealership, where review requests should fire off every sale and every repair order in the DMS. Dealers also deal with car-specific review sites, sales and service teams that need separate reporting, and OEM programs that watch customer satisfaction.
 

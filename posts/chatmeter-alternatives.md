@@ -69,7 +69,7 @@ Like Chatmeter, Birdeye covers reviews, listings and competitor tracking. The di
 **Pros**
 
 - **Broad vertical fit:** Dedicated pages and stories for many non-restaurant industries.
-- **Well rated:** Capterra reviewers often praise daily review alerts and the task board.
+- **Well rated:** Capterra reviewers praise daily review alerts and the task board.
 - **Agent approach:** Covers requests, replies and follow-up in one flow.
 
 **Cons**
@@ -236,7 +236,7 @@ BrightLocal is a local SEO platform used by agencies and local businesses. Its R
 
 **Pros**
 
-- **Highly rated:** Capterra reviewers often praise its local SEO tools and support.
+- **Highly rated:** Capterra reviewers praise its local SEO tools and support.
 - **Agency friendly:** Manage many locations or clients from one account.
 - **SEO context:** Reviews sit next to rankings and listings data.
 

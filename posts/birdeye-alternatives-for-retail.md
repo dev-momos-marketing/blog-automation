@@ -7,7 +7,7 @@ author: Vincent Nguyen
 featured: false
 ---
 
-Birdeye is an AI platform for multi-location businesses. Its marketing "coworker," Jay, handles reviews, listings and related tasks, while Robin covers surveys, competitor tracking and reporting. Retail is on Birdeye's industry list, and store chains use it to collect and answer Google reviews.
+Birdeye is an AI platform for multi-location businesses. Its marketing "coworker," Jay, handles reviews, listings and related tasks, while Robin covers surveys, competitor tracking and reporting. Retail is one of the industries on Birdeye's homepage menu.
 
 Retail teams still look at other options. On G2 and Capterra, reviewers credit Birdeye for support and ease of use. The pain points they raise include a learning curve, a dashboard some find confusing, integrations that stop syncing, and review requests that don't pay off for everyone. Retail adds its own needs. A chain with hundreds of stores gets a steady flood of reviews, store staff turn over often, and many brands also care about product reviews on their own site.
 

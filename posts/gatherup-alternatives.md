@@ -9,7 +9,7 @@ featured: false
 
 GatherUp, known as GetFiveStars until 2018, is a review and reputation platform for local businesses, multi-location brands and agencies. In December 2025, The Insight Integrity Group acquired GatherUp along with its sister product Grade.us, and folded both into its platform, The Transparency Company. It sends review requests by email and SMS, drafts replies with AI, groups feedback into themes and compares you with competitors. Its newer Review Defense feature watches for reviews that break platform rules and can file disputes. Agencies can also run it under their own brand.
 
-GatherUp scores well on Capterra, and reviewers often call it easy to set up. The complaints that do show up are worth a look. Some reviewers report long waits for chat support, or support limited to head office hours. One found outreach emails hard to customize, and an agency reviewer says a few features and parts of the interface feel clumsy. Older reviews also asked for more review sites, such as Yelp. And as a brand adds locations, it may want deeper AI replies, regional reporting or a way to recover unhappy customers.
+GatherUp scores well on Capterra, and reviewers call it easy to set up. The complaints that do show up are worth a look. Some reviewers report long waits for chat support, or support limited to head office hours. One found outreach emails hard to customize, and an agency reviewer says a few features and parts of the interface feel clumsy. Older reviews also asked for more review sites, such as Yelp. And as a brand adds locations, it may want deeper AI replies, regional reporting or a way to recover unhappy customers.
 
 We judged each alternative on review monitoring, AI replies, review request tools, reporting by location, and fit for multi-location brands or the agencies that serve them.
 
@@ -69,7 +69,7 @@ Birdeye covers the same ground as GatherUp, with more automation on top. Its AI 
 **Pros**
 
 - **Wide industry fit:** Many non-restaurant verticals have their own pages and stories.
-- **Strong scores:** Capterra reviewers often praise daily review alerts and support.
+- **Strong scores:** Capterra reviewers praise daily review alerts and support.
 - **More automation:** Covers requests, replies and fixes in one flow.
 
 **Cons**
@@ -97,7 +97,7 @@ Grade.us organizes many brands and locations in one account and automates gettin
 **Pros**
 
 - **Agency first:** Built to resell review management as a service.
-- **High user scores:** Capterra reviewers often praise its focus on review collection.
+- **High user scores:** Capterra reviewers praise its focus on review collection.
 - **Easy to learn:** Reviewers describe the interface as easy to pick up.
 
 **Cons**
@@ -124,7 +124,7 @@ The difference is focus. BrightLocal pairs reviews with rank tracking, listings 
 
 **Pros**
 
-- **Top user scores:** Capterra reviewers often praise its tools and support.
+- **Top user scores:** Capterra reviewers praise its tools and support.
 - **Agency friendly:** Manage many clients or locations in one account.
 - **SEO view:** Reviews sit next to rankings and listings.
 
@@ -153,7 +153,7 @@ NiceJob also tracks which team members drive the most five-star reviews. That he
 
 **Pros**
 
-- **Very easy to use:** Capterra reviewers often praise ease of use and automation.
+- **Very easy to use:** Capterra reviewers praise ease of use and automation.
 - **Franchise ready:** NiceJob markets a version for franchisees.
 - **Integrations:** Reviewers mention connecting it to their CRM and job tools.
 
@@ -217,7 +217,7 @@ GatherUp is review-first. Podium bundles reviews with texting, lead response and
 **Cons**
 
 - **Support complaints:** Many Capterra reviewers describe slow or hard-to-reach support.
-- **Cancellation trouble:** Several reviewers say canceling a contract was hard.
+- **Cancellation trouble:** Some reviewers describe trouble canceling a contract.
 - **Glitches:** Some reviewers mention lag during busy periods.
 
 Capterra rating: 4.2/5 (527 reviews, checked Dec 2026)
