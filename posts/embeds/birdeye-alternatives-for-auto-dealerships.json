@@ -1,0 +1,133 @@
+{
+ "embeds": "<template data-embed=\"keyTakeaways\">\n<div id=\"key-takeaways\">\n<style>\n#key-takeaways,#key-takeaways *{box-sizing:border-box;margin:0;padding:0}\n#key-takeaways{font-family:'Poppins',sans-serif;background:#FDF7F6;border:1px solid #F4DEDB;border-left:4px solid #D73E33;border-radius:12px;padding:24px 28px;max-width:860px}\n#key-takeaways .t{font-size:13px;font-weight:600;color:#D73E33;text-transform:uppercase;letter-spacing:1.2px;margin-bottom:14px}\n#key-takeaways ul{list-style:none;display:grid;gap:12px}\n#key-takeaways li{position:relative;padding-left:30px;font-size:17px;line-height:1.6;color:#15181E}\n#key-takeaways li::before{content:\"\";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:#D73E33}\n#key-takeaways li::after{content:\"\";position:absolute;left:6px;top:9px;width:5px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}\n@media (max-width:600px){#key-takeaways{padding:20px}#key-takeaways li{font-size:16px}}\n</style>\n<div class=\"t\">Key takeaways</div>\n<ul>\n<li>Birdeye lists automotive as an industry, but dealers often want DMS-triggered requests, car review sites and sales versus service reporting.</li>\n<li>Momos fits dealer groups that want AI replies on every review plus a recovery flow for unhappy customers.</li>\n<li>Reputation and Widewail offer the deepest network and competitor reporting for dealer groups and OEMs.</li>\n<li>Podium, Kenect and Digital Air Strike bundle reviews with messaging, leads or managed services.</li>\n<li>Check every request and feedback flow against Google&#x27;s review policy.</li>\n</ul>\n</div>\n</template>\n<template data-embed=\"compare\">\n<div id=\"cmp\">\n<style>\n#cmp,#cmp *{box-sizing:border-box;margin:0;padding:0}\n#cmp{font-family:'Poppins',sans-serif;color:#15181E;max-width:860px}\n#cmp input{position:absolute;opacity:0;pointer-events:none}\n#cmp .head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}\n#cmp .ttl{font-size:13px;font-weight:600;color:#D73E33;text-transform:uppercase;letter-spacing:1.2px}\n#cmp .tabs{display:inline-flex;background:#F5EFEC;border:1px solid #E3DCDA;border-radius:999px;padding:4px;gap:4px}\n#cmp .tabs label{cursor:pointer;font-size:13px;font-weight:500;padding:7px 14px;border-radius:999px;color:#353D4D;transition:background .15s,color .15s}\n#cmp .tabs label:hover{color:#15181E}\n#t-best:checked~.head label[for=t-best],#t-feat:checked~.head label[for=t-feat],#t-cons:checked~.head label[for=t-cons]{background:#D73E33;color:#fff;box-shadow:0 4px 12px -4px rgba(215,62,51,.5)}\n#t-best:focus-visible~.head label[for=t-best],#t-feat:focus-visible~.head label[for=t-feat],#t-cons:focus-visible~.head label[for=t-cons]{outline:2px solid #15181E;outline-offset:2px}\n#cmp .tbl{border:1px solid #E3DCDA;border-radius:14px;overflow:hidden;background:#fff}\n#cmp .row{display:grid;grid-template-columns:52px 190px minmax(0,1fr);gap:16px;align-items:center;padding:14px 20px;border-top:1px solid #F1ECEA;transition:background .15s}\n#cmp .row:hover{background:#FDF7F6}\n#cmp .row.hd{background:#D73E33;border-top:0;padding:12px 20px}\n#cmp .row.hd div{font-size:12px;font-weight:600;color:#fff;text-transform:uppercase;letter-spacing:.06em}\n#cmp .row.pick{background:#FEF2F2}\n#cmp .n{font-size:16px;font-weight:700;color:#D73E33}\n#cmp .name{font-weight:600;font-size:16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}\n#cmp .badge{background:#D73E33;color:#fff;font-size:10px;font-weight:600;padding:2px 8px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em}\n#cmp .cell{display:none;font-size:15px;line-height:1.6;color:#353D4D}\n#cmp .chip{display:inline-block;font-size:12.5px;font-weight:500;line-height:1.3;color:#15181E;background:#F7F3F1;border:1px solid #EAE2DF;border-radius:999px;padding:4px 10px;margin:3px 6px 3px 0}\n#cmp .v-cons .chip{background:#FFF7ED;border-color:#F6DFC6}\n#cmp .muted{color:#8A8F99;font-size:13px}\n#t-best:checked~.tbl .v-best,#t-feat:checked~.tbl .v-feat,#t-cons:checked~.tbl .v-cons{display:block}\n#t-best:checked~.tbl .h-best,#t-feat:checked~.tbl .h-feat,#t-cons:checked~.tbl .h-cons{display:block}\n#cmp .hcol{display:none}\n#cmp .note{font-size:12px;color:#8A8F99;margin-top:10px}\n@media (max-width:640px){#cmp .row{grid-template-columns:36px minmax(0,1fr);gap:6px 12px;padding:14px 16px}#cmp .row .cell{grid-column:2}#cmp .row.hd .hcol{display:none!important}#cmp .tabs label{padding:6px 10px;font-size:12px}}\n</style>\n<input type=\"radio\" name=\"cmp-tab\" id=\"t-best\" checked>\n<input type=\"radio\" name=\"cmp-tab\" id=\"t-feat\">\n<input type=\"radio\" name=\"cmp-tab\" id=\"t-cons\">\n<div class=\"head\"><div class=\"ttl\">Birdeye alternatives at a glance</div>\n<div class=\"tabs\" role=\"tablist\"><label for=\"t-best\">Best for</label><label for=\"t-feat\">Key features</label><label for=\"t-cons\">Watch out for</label></div></div>\n<div class=\"tbl\">\n<div class=\"row hd\"><div>#</div><div>Platform</div><div><span class=\"hcol h-best\">Best for</span><span class=\"hcol h-feat\">Key features</span><span class=\"hcol h-cons\">Watch out for</span></div></div>\n<div class=\"row pick\">\n<div class=\"n\">01</div>\n<div class=\"name\">Momos<span class=\"badge\">Our pick</span></div>\n<div class=\"cell v-best\">Dealer groups that want AI replies on every review and a recovery flow for unhappy customers.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">AI Review Manager</span><span class=\"chip\">Unified Inbox</span><span class=\"chip\">Alfie, the Experience Agent</span><span class=\"chip\">Review-triggered recovery</span><span class=\"chip\">Rockie, the Intelligence Agent</span><span class=\"chip\">Location dashboards</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Made for groups</span><span class=\"chip\">Setup time</span><span class=\"chip\">No auto case studies yet</span></div>\n</div>\n<div class=\"row\">\n<div class=\"n\">02</div>\n<div class=\"name\">Reputation</div>\n<div class=\"cell v-best\">OEMs and large dealer groups that need reporting from brand down to rooftop.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">Reviews and surveys</span><span class=\"chip\">RepScore</span><span class=\"chip\">Reputation IQ</span><span class=\"chip\">Journey insights</span><span class=\"chip\">Competitive insights</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Enterprise weight</span><span class=\"chip\">Broad platform</span></div>\n</div>\n<div class=\"row\">\n<div class=\"n\">03</div>\n<div class=\"name\">Widewail</div>\n<div class=\"cell v-best\">Dealers that want review insight on staff and competitors, plus human reply writers.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">DMS-triggered requests</span><span class=\"chip\">Review response</span><span class=\"chip\">Employee Snapshot</span><span class=\"chip\">Competitive benchmarking</span><span class=\"chip\">Sentiment analysis</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Auto-only scope</span><span class=\"chip\">Franchise-dealer data</span></div>\n</div>\n<div class=\"row\">\n<div class=\"n\">04</div>\n<div class=\"name\">Podium</div>\n<div class=\"cell v-best\">Dealers that want reviews inside an AI system for sales and service leads.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">AI Reputation Specialist</span><span class=\"chip\">Review automations</span><span class=\"chip\">All-in-one inbox</span><span class=\"chip\">Reporting</span><span class=\"chip\">Mobile app</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Lead focus</span><span class=\"chip\">Lighter analytics</span></div>\n</div>\n<div class=\"row\">\n<div class=\"n\">05</div>\n<div class=\"name\">Kenect</div>\n<div class=\"cell v-best\">Dealers that want text-based review requests tied to the DMS.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">Automated requests</span><span class=\"chip\">Bulk requests</span><span class=\"chip\">Auto review sites</span><span class=\"chip\">Managed reputation</span><span class=\"chip\">Messaging tools</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Private feedback routing</span><span class=\"chip\">Messaging-first</span></div>\n</div>\n<div class=\"row\">\n<div class=\"n\">06</div>\n<div class=\"name\">Digital Air Strike</div>\n<div class=\"cell v-best\">Dealers that want a managed team to handle reviews for them.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">Managed review responses</span><span class=\"chip\">Review Surge surveys</span><span class=\"chip\">Text review requests</span><span class=\"chip\">Review disputes</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Check your flows</span><span class=\"chip\">Broad agency menu</span></div>\n</div>\n<div class=\"row\">\n<div class=\"n\">07</div>\n<div class=\"name\">Alchemer Reputation Management</div>\n<div class=\"cell v-best\">Dealer groups that want reviews next to survey data.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">Review monitoring</span><span class=\"chip\">AI responses</span><span class=\"chip\">Alerts and routing</span><span class=\"chip\">Location analytics</span><span class=\"chip\">Review generation</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Not auto-specific</span><span class=\"chip\">Recent merger</span></div>\n</div>\n<div class=\"row\">\n<div class=\"n\">08</div>\n<div class=\"name\">ReviewTrackers</div>\n<div class=\"cell v-best\">Auto brands that want review analytics and competitor tracking.</div>\n<div class=\"cell v-feat\"><span class=\"chip\">Monitoring and analysis</span><span class=\"chip\">Review collection</span><span class=\"chip\">CX analytics</span><span class=\"chip\">Competitor analysis</span></div>\n<div class=\"cell v-cons\"><span class=\"chip\">Ownership changes</span><span class=\"chip\">AI replies unclear</span></div>\n</div>\n</div>\n<p class=\"note\">Switch tabs to compare. Details for each tool are in its section below.</p>\n</div>\n</template>\n<template data-embed=\"agents\">\n<div id=\"bn-agents\">\n<style>\n#bn-agents,#bn-agents *{box-sizing:border-box;margin:0;padding:0}\n#bn-agents{container-type:inline-size;font-family:'Poppins',sans-serif;color:#15181E;max-width:860px;line-height:1.5}\n#bn-agents a{text-decoration:none}\n#bn-agents img{display:block;height:auto;max-width:100%}\n#bn-agents .card{display:grid;border-radius:20px;overflow:hidden;background:#fff;border:1px solid #E3DCDA}\n#bn-agents .top{padding:18px 24px 0;font-size:13px;font-weight:500;color:#353D4D}\n#bn-agents .halves{display:grid;grid-template-columns:1fr 1fr}\n#bn-agents .half{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;align-items:end;padding:16px 24px 0}\n#bn-agents .half+.half{border-left:1px dashed #E3DCDA}\n#bn-agents .half img{width:110px;transition:transform .2s}\n#bn-agents .half:hover img{transform:translateY(-4px)}\n#bn-agents .t{display:grid;gap:8px;padding-bottom:22px}\n#bn-agents .t b{font-size:18px;font-weight:600;line-height:1.3}\n#bn-agents .t span{font-size:14px;color:#353D4D;line-height:1.55}\n#bn-agents .lnk{font-size:15px;font-weight:600;color:#D73E33;width:max-content}\n#bn-agents .lnk:hover{text-decoration:underline}\n#bn-agents .al{background:linear-gradient(0deg,#FBF3E6,transparent 70%)}\n#bn-agents .ro{background:linear-gradient(0deg,#EFF2E4,transparent 70%)}\n@media (prefers-reduced-motion:reduce){#bn-agents .half img{transition:none}}\n@container (max-width:600px){#bn-agents .halves{grid-template-columns:1fr}#bn-agents .half+.half{border-left:0;border-top:1px dashed #E3DCDA}#bn-agents .half{grid-template-columns:84px minmax(0,1fr)}#bn-agents .half img{width:84px}}\n</style>\n<div class=\"card\">\n<p class=\"top\">Two AI agents for review management at every location</p>\n<div class=\"halves\">\n<div class=\"half al\"><img src=\"https://framerusercontent.com/images/t2exhITLWS76cM33xUI5e0tmZA.png?scale-down-to=512\" alt=\"Alfie\" width=\"487\" height=\"512\" loading=\"lazy\"><div class=\"t\"><b>Alfie replies to your reviews</b><span>Answers reviews and messages in your brand voice, around the clock.</span><a class=\"lnk\" href=\"https://www.momos.com/alfie\">Meet Alfie \u2192</a></div></div>\n<div class=\"half ro\"><img src=\"https://framerusercontent.com/images/yJ600agNKzLxNZar8q5bPtRhu0.png?scale-down-to=512\" alt=\"Rockie\" width=\"479\" height=\"512\" loading=\"lazy\"><div class=\"t\"><b>Rockie tells you what they say</b><span>Spots the issue at each location and what to do about it.</span><a class=\"lnk\" href=\"https://www.momos.com/rockie\">Meet Rockie \u2192</a></div></div>\n</div>\n</div>\n</div>\n</template>\n<template data-embed=\"demo\">\n<div id=\"bn-demo\">\n<style>\n#bn-demo,#bn-demo *{box-sizing:border-box;margin:0;padding:0}\n#bn-demo{container-type:inline-size;font-family:'Poppins',sans-serif;color:#15181E;max-width:860px}\n#bn-demo .card{display:grid;grid-template-columns:minmax(0,1fr) 150px;align-items:end;gap:16px;background:#FBF8F4;border:1px solid #ECE6DE;border-radius:20px;overflow:hidden;padding:28px 0 0 28px}\n#bn-demo .copy{display:grid;gap:12px;padding-bottom:28px}\n#bn-demo .tag{display:inline-block;width:max-content;background:#FFEBEB;color:#D73E33;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:6px}\n#bn-demo .h{font-size:22px;font-weight:700;line-height:1.25;letter-spacing:-.01em}\n#bn-demo .p{font-size:15px;line-height:1.6;color:#353D4D;max-width:520px}\n#bn-demo .btn{display:inline-flex;align-items:center;gap:10px;background:#D73E33;color:#fff;font-weight:600;font-size:15px;padding:10px 10px 10px 18px;border-radius:12px;box-shadow:0 6px 18px -6px rgba(215,62,51,.55);width:max-content;text-decoration:none;transition:transform .15s,background .15s}\n#bn-demo .btn i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#fff;color:#D73E33;font-style:normal;font-size:14px}\n#bn-demo .btn:hover{transform:translateY(-1px);background:#b83029}\n#bn-demo img{display:block;width:150px;height:auto;transform:scaleX(-1)}\n@media (prefers-reduced-motion:reduce){#bn-demo .btn{transition:none}}\n@container (max-width:560px){#bn-demo .card{grid-template-columns:1fr;padding:24px 24px 0}#bn-demo img{width:110px;justify-self:end}}\n</style>\n<div class=\"card\">\n<div class=\"copy\">\n<span class=\"tag\">See it on your data</span>\n<p class=\"h\">Reply to every review at every location, without adding headcount</p>\n<p class=\"p\">Book a demo to see AI review replies, real-time alerts and location dashboards on your own reviews.</p>\n<a class=\"btn\" href=\"https://www.momos.com/book-a-demo\">Book a demo <i>\u2192</i></a>\n</div>\n<img src=\"https://framerusercontent.com/images/t2exhITLWS76cM33xUI5e0tmZA.png?scale-down-to=512\" alt=\"Alfie by Momos\" width=\"487\" height=\"512\" loading=\"lazy\">\n</div>\n</div>\n</template>",
+ "tools": [
+  {
+   "name": "Momos",
+   "features": [
+    "AI Review Manager",
+    "Unified Inbox",
+    "Alfie, the Experience Agent",
+    "Review-triggered recovery",
+    "Rockie, the Intelligence Agent",
+    "Location dashboards"
+   ],
+   "cons": [
+    "Made for groups",
+    "Setup time",
+    "No auto case studies yet"
+   ],
+   "best": "Dealer groups that want AI replies on every review and a recovery flow for unhappy customers.",
+   "image": "momos"
+  },
+  {
+   "name": "Reputation",
+   "features": [
+    "Reviews and surveys",
+    "RepScore",
+    "Reputation IQ",
+    "Journey insights",
+    "Competitive insights"
+   ],
+   "cons": [
+    "Enterprise weight",
+    "Broad platform"
+   ],
+   "best": "OEMs and large dealer groups that need reporting from brand down to rooftop.",
+   "image": "https://raw.githubusercontent.com/dev-momos-marketing/blog-automation/main/posts/images/homepages/reputation.jpg"
+  },
+  {
+   "name": "Widewail",
+   "features": [
+    "DMS-triggered requests",
+    "Review response",
+    "Employee Snapshot",
+    "Competitive benchmarking",
+    "Sentiment analysis"
+   ],
+   "cons": [
+    "Auto-only scope",
+    "Franchise-dealer data"
+   ],
+   "best": "Dealers that want review insight on staff and competitors, plus human reply writers.",
+   "image": "https://raw.githubusercontent.com/dev-momos-marketing/blog-automation/main/posts/images/homepages/widewail.jpg"
+  },
+  {
+   "name": "Podium",
+   "features": [
+    "AI Reputation Specialist",
+    "Review automations",
+    "All-in-one inbox",
+    "Reporting",
+    "Mobile app"
+   ],
+   "cons": [
+    "Lead focus",
+    "Lighter analytics"
+   ],
+   "best": "Dealers that want reviews inside an AI system for sales and service leads.",
+   "image": "https://raw.githubusercontent.com/dev-momos-marketing/blog-automation/main/posts/images/homepages/podium.jpg"
+  },
+  {
+   "name": "Kenect",
+   "features": [
+    "Automated requests",
+    "Bulk requests",
+    "Auto review sites",
+    "Managed reputation",
+    "Messaging tools"
+   ],
+   "cons": [
+    "Private feedback routing",
+    "Messaging-first"
+   ],
+   "best": "Dealers that want text-based review requests tied to the DMS.",
+   "image": "https://raw.githubusercontent.com/dev-momos-marketing/blog-automation/main/posts/images/homepages/kenect.jpg"
+  },
+  {
+   "name": "Digital Air Strike",
+   "features": [
+    "Managed review responses",
+    "Review Surge surveys",
+    "Text review requests",
+    "Review disputes"
+   ],
+   "cons": [
+    "Check your flows",
+    "Broad agency menu"
+   ],
+   "best": "Dealers that want a managed team to handle reviews for them.",
+   "image": null
+  },
+  {
+   "name": "Alchemer Reputation Management",
+   "features": [
+    "Review monitoring",
+    "AI responses",
+    "Alerts and routing",
+    "Location analytics",
+    "Review generation"
+   ],
+   "cons": [
+    "Not auto-specific",
+    "Recent merger"
+   ],
+   "best": "Dealer groups that want reviews next to survey data.",
+   "image": "https://raw.githubusercontent.com/dev-momos-marketing/blog-automation/main/posts/images/homepages/alchemer.jpg"
+  },
+  {
+   "name": "ReviewTrackers",
+   "features": [
+    "Monitoring and analysis",
+    "Review collection",
+    "CX analytics",
+    "Competitor analysis"
+   ],
+   "cons": [
+    "Ownership changes",
+    "AI replies unclear"
+   ],
+   "best": "Auto brands that want review analytics and competitor tracking.",
+   "image": "https://raw.githubusercontent.com/dev-momos-marketing/blog-automation/main/posts/images/homepages/reviewtrackers.jpg"
+  }
+ ]
+}
