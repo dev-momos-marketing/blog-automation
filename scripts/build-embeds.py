@@ -59,10 +59,17 @@ def parse(md):
     tools = []
     for i in range(1, len(parts), 3):
         name, section = parts[i + 1].strip(), parts[i + 2]
-        tools.append({"name": name, "features": labels(section, "Key features"), "cons": labels(section, "Cons")})
+        notable = re.search(r"<!--\s*notable:\s*(.+?)\s*-->", section)
+        tools.append({"name": name, "notable": notable.group(1) if notable else "",
+                      "features": labels(section, "Key features"), "cons": labels(section, "Cons")})
     for t, (_, best) in zip(tools, picks):
         best = re.sub(r"^best (for|if)\s+", "", strip_md(best), flags=re.I)
         t["best"] = best[:1].upper() + best[1:]
+    # The blog template gives each H2 in the post an id "th-<index>", counting from 0.
+    h2s = [h for h in re.findall(r"^## (.+)$", body, re.M) if h.strip() != "Key takeaways"]
+    for t in tools:
+        idx = next((k for k, h in enumerate(h2s) if re.match(r"\d+\. " + re.escape(t["name"]) + r"$", h.strip())), None)
+        t["anchor"] = f"#th-{idx}" if idx is not None else ""
     take = re.search(r"^## Key takeaways\s*\n((?:- .*\n?)+)", body, re.M)
     takeaways = [strip_md(l[2:]) for l in take.group(1).strip().splitlines()] if take else []
     return tools, takeaways
@@ -89,59 +96,60 @@ def key_takeaways(items):
 
 
 def compare(tools, subject):
+    """Comparison table in the style of the blog's best-restaurant-feedback-management-software post,
+    with CSS-only tabs to switch the third column."""
     rows = []
     for i, t in enumerate(tools):
         momos = t["name"] == "Momos"
-        badge = '<span class="badge">Our pick</span>' if momos else ""
-        chips = lambda xs: "".join(f'<span class="chip">{e(x)}</span>' for x in xs) or '<span class="muted">See the section below</span>'
-        rows.append(f"""<div class="row{' pick' if momos else ''}">
-<div class="n">{i + 1:02d}</div>
-<div class="name">{e(t['name'])}{badge}</div>
-<div class="cell v-best">{e(t.get('best', ''))}</div>
-<div class="cell v-feat">{chips(t['features'])}</div>
-<div class="cell v-cons">{chips(t['cons'])}</div>
-</div>""")
+        bg = "#FEF2F2" if momos else ("#fff" if i % 2 else "#FAFAFA")
+        line = "#FECACA" if momos else "#F3F4F6"
+        name = e(t["name"])
+        link = f'<a href="{t["anchor"]}">{name}</a>' if t.get("anchor") else name
+        badge = '<span class="badge">Best Pick</span>' if momos else ""
+        dots = lambda xs: " · ".join(e(x) for x in xs)
+        rows.append(f"""<tr style="background:{bg};border-bottom:1px solid {line}"{' class="pick"' if momos else ''}>
+<td class="n">{i + 1:02d}</td>
+<td class="p">{link}{badge}</td>
+<td class="c"><span class="v-not">{e(t.get('notable') or t.get('best', ''))}</span><span class="v-feat">{dots(t['features'])}</span><span class="v-cons">{dots(t['cons'])}</span></td>
+</tr>""")
     return f"""<div id="cmp">
 <style>
 #cmp,#cmp *{{box-sizing:border-box;margin:0;padding:0}}
-#cmp{{font-family:'Poppins',sans-serif;color:#15181E;max-width:860px}}
+#cmp{{font-family:'Poppins',sans-serif;color:#15181E;width:100%}}
 #cmp input{{position:absolute;opacity:0;pointer-events:none}}
-#cmp .head{{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}}
-#cmp .ttl{{font-size:13px;font-weight:600;color:#D73E33;text-transform:uppercase;letter-spacing:1.2px}}
-#cmp .tabs{{display:inline-flex;background:#F5EFEC;border:1px solid #E3DCDA;border-radius:999px;padding:4px;gap:4px}}
+#cmp .tabs{{display:inline-flex;flex-wrap:wrap;gap:4px;background:#F5EFEC;border:1px solid #E3DCDA;border-radius:999px;padding:4px;margin-bottom:12px}}
 #cmp .tabs label{{cursor:pointer;font-size:13px;font-weight:500;padding:7px 14px;border-radius:999px;color:#353D4D;transition:background .15s,color .15s}}
-#cmp .tabs label:hover{{color:#15181E}}
-#t-best:checked~.head label[for=t-best],#t-feat:checked~.head label[for=t-feat],#t-cons:checked~.head label[for=t-cons]{{background:#D73E33;color:#fff;box-shadow:0 4px 12px -4px rgba(215,62,51,.5)}}
-#t-best:focus-visible~.head label[for=t-best],#t-feat:focus-visible~.head label[for=t-feat],#t-cons:focus-visible~.head label[for=t-cons]{{outline:2px solid #15181E;outline-offset:2px}}
-#cmp .tbl{{border:1px solid #E3DCDA;border-radius:14px;overflow:hidden;background:#fff}}
-#cmp .row{{display:grid;grid-template-columns:52px 190px minmax(0,1fr);gap:16px;align-items:center;padding:14px 20px;border-top:1px solid #F1ECEA;transition:background .15s}}
-#cmp .row:hover{{background:#FDF7F6}}
-#cmp .row.hd{{background:#D73E33;border-top:0;padding:12px 20px}}
-#cmp .row.hd div{{font-size:12px;font-weight:600;color:#fff;text-transform:uppercase;letter-spacing:.06em}}
-#cmp .row.pick{{background:#FEF2F2}}
-#cmp .n{{font-size:16px;font-weight:700;color:#D73E33}}
-#cmp .name{{font-weight:600;font-size:16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}}
-#cmp .badge{{background:#D73E33;color:#fff;font-size:10px;font-weight:600;padding:2px 8px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em}}
-#cmp .cell{{display:none;font-size:15px;line-height:1.6;color:#353D4D}}
-#cmp .chip{{display:inline-block;font-size:12.5px;font-weight:500;line-height:1.3;color:#15181E;background:#F7F3F1;border:1px solid #EAE2DF;border-radius:999px;padding:4px 10px;margin:3px 6px 3px 0}}
-#cmp .v-cons .chip{{background:#FFF7ED;border-color:#F6DFC6}}
-#cmp .muted{{color:#8A8F99;font-size:13px}}
-#t-best:checked~.tbl .v-best,#t-feat:checked~.tbl .v-feat,#t-cons:checked~.tbl .v-cons{{display:block}}
-#t-best:checked~.tbl .h-best,#t-feat:checked~.tbl .h-feat,#t-cons:checked~.tbl .h-cons{{display:block}}
-#cmp .hcol{{display:none}}
-#cmp .note{{font-size:12px;color:#8A8F99;margin-top:10px}}
-@media (max-width:640px){{#cmp .row{{grid-template-columns:36px minmax(0,1fr);gap:6px 12px;padding:14px 16px}}#cmp .row .cell{{grid-column:2}}#cmp .row.hd .hcol{{display:none!important}}#cmp .tabs label{{padding:6px 10px;font-size:12px}}}}
+#t-not:checked~.tabs label[for=t-not],#t-feat:checked~.tabs label[for=t-feat],#t-cons:checked~.tabs label[for=t-cons]{{background:#D73E33;color:#fff}}
+#t-not:focus-visible~.tabs label[for=t-not],#t-feat:focus-visible~.tabs label[for=t-feat],#t-cons:focus-visible~.tabs label[for=t-cons]{{outline:2px solid #15181E;outline-offset:2px}}
+#cmp .wrap{{border:1px solid #E5E7EB;border-radius:12px;overflow:hidden}}
+#cmp table{{width:100%;border-collapse:collapse;font-size:16px}}
+#cmp thead tr{{background:#D73E33}}
+#cmp th{{text-align:left;padding:14px 20px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#fff}}
+#cmp th:first-child{{width:56px}}
+#cmp td{{padding:16px 20px;vertical-align:middle}}
+#cmp td.n{{font-size:15px;font-weight:600;color:#D73E33}}
+#cmp tr.pick td.n{{font-weight:700}}
+#cmp td.p a{{color:#15181E;font-weight:500;text-decoration:underline;text-underline-offset:2px}}
+#cmp tr.pick td.p a{{font-weight:600}}
+#cmp td.p{{white-space:nowrap}}
+#cmp .badge{{background:#D73E33;color:#fff;font-size:10px;font-weight:600;padding:2px 8px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em;margin-left:8px;vertical-align:middle}}
+#cmp td.c{{font-size:16px;line-height:1.6;color:#15181E}}
+#cmp .v-not,#cmp .v-feat,#cmp .v-cons,#cmp .h-not,#cmp .h-feat,#cmp .h-cons{{display:none}}
+#t-not:checked~.wrap .v-not,#t-feat:checked~.wrap .v-feat,#t-cons:checked~.wrap .v-cons,#t-not:checked~.wrap .h-not,#t-feat:checked~.wrap .h-feat,#t-cons:checked~.wrap .h-cons{{display:inline}}
+@media (max-width:640px){{#cmp th,#cmp td{{padding:12px 12px}}#cmp th:first-child{{width:40px}}#cmp td.p{{white-space:normal}}#cmp .badge{{display:inline-block;margin:4px 0 0}}#cmp td.c{{font-size:15px}}}}
 </style>
-<input type="radio" name="cmp-tab" id="t-best" checked>
+<input type="radio" name="cmp-tab" id="t-not" checked>
 <input type="radio" name="cmp-tab" id="t-feat">
 <input type="radio" name="cmp-tab" id="t-cons">
-<div class="head"><div class="ttl">{e(subject)} alternatives at a glance</div>
-<div class="tabs" role="tablist"><label for="t-best">Best for</label><label for="t-feat">Key features</label><label for="t-cons">Watch out for</label></div></div>
-<div class="tbl">
-<div class="row hd"><div>#</div><div>Platform</div><div><span class="hcol h-best">Best for</span><span class="hcol h-feat">Key features</span><span class="hcol h-cons">Watch out for</span></div></div>
+<div class="tabs" role="tablist" aria-label="Compare {e(subject)} alternatives"><label for="t-not">Notable for</label><label for="t-feat">Key features</label><label for="t-cons">Watch out for</label></div>
+<div class="wrap">
+<table>
+<thead><tr><th>#</th><th>Platform</th><th><span class="h-not">Notable For</span><span class="h-feat">Key Features</span><span class="h-cons">Watch Out For</span></th></tr></thead>
+<tbody>
 {chr(10).join(rows)}
+</tbody>
+</table>
 </div>
-<p class="note">Switch tabs to compare. Details for each tool are in its section below.</p>
 </div>"""
 
 
