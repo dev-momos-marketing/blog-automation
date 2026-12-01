@@ -99,7 +99,7 @@ Reputation Manager monitors 80+ review sites, including niche industry sites, an
 
 **Cons**
 
-- **Busy dashboard:** Some Capterra reviewers say it is easy to get lost among the many tools.
+- **Busy dashboard:** One Capterra reviewer said it is easy to get lost among the many tools.
 - **Setup steps:** One reviewer found the citation builder confusing at first.
 - **Regional coverage:** A reviewer in Greece said coverage there was limited.
 
@@ -152,7 +152,7 @@ The Review Response Agent drafts replies from the full review, including photos 
 
 **Cons**
 
-- **Learning curve:** Some Capterra reviewers say it takes time to learn.
+- **Learning curve:** One Capterra reviewer said it can be complex to learn at first.
 - **More than some need:** One reviewer said it offered more than they needed.
 
 Capterra rating: 4.7/5 (712 reviews, checked Dec 2026)
@@ -179,7 +179,7 @@ Requests go out by SMS or email after a visit. AI reads each review's sentiment 
 **Cons**
 
 - **Harder to move around:** A Capterra reviewer said the platform is less easy to get around as features grew.
-- **Occasional glitches:** Some reviewers mention minor bugs.
+- **Occasional glitches:** One reviewer said it can be glitchy now and then.
 
 Capterra rating: 4.4/5 (184 reviews, checked Dec 2026)
 

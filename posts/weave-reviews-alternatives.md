@@ -47,7 +47,7 @@ The [AI Review Manager](https://www.momos.com/product/ai-review-manager) sends b
 
 **Cons**
 
-- **Healthcare proof:** Most published case studies so far come from restaurant and hospitality brands, not dental or medical groups.
+- **Healthcare proof:** Most published case studies so far come from restaurant and hospitality brands, so ask for healthcare references.
 - **Setup time:** About a week with the Momos team before Alfie replies on its own.
 - **Compliance check:** Ask Momos for its HIPAA terms and a BAA, as you would with any vendor.
 
@@ -100,7 +100,7 @@ rater8's site says it is "Fully secure & HIPAA-compliant."
 **Cons**
 
 - **Healthcare only:** Not for groups with other business types.
-- **Reputation only:** Its site describes reputation and survey tools, not phones or payments, so you would keep a separate front-office tool.
+- **Reputation only:** Its site describes reputation and survey tools. You would keep a separate tool for phones and payments.
 
 ## 4. Birdeye
 

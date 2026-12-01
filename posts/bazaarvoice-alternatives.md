@@ -72,7 +72,7 @@ Birdeye now runs on AI agents. The Review Response Agent drafts replies using th
 
 **Cons**
 
-- **Takes time to learn:** Some Capterra reviewers mention a learning curve.
+- **Takes time to learn:** One Capterra reviewer said it can be complex to learn at first.
 - **Feature-heavy:** One reviewer said it offered more than they needed.
 
 Capterra rating: 4.7/5 (712 reviews, checked Dec 2026)
@@ -99,7 +99,7 @@ Review requests go out by SMS or email after a visit, and you can see which stor
 **Cons**
 
 - **Busier interface:** A Capterra reviewer said it has become harder to get around as features were added.
-- **Some glitches:** A few reviewers mention occasional bugs.
+- **Some glitches:** One reviewer said it can be glitchy now and then.
 - **No product reviews:** You would keep a separate tool for product pages.
 
 Capterra rating: 4.4/5 (184 reviews, checked Dec 2026)
@@ -204,8 +204,8 @@ In August 2025, Yotpo said it would retire its email and SMS products in Decembe
 
 **Cons**
 
-- **Integration outside Shopify:** Some Capterra reviewers found non-Shopify setups awkward.
-- **Product changes:** A few reviewers say they had to move tools after Yotpo retired products they relied on.
+- **Integration outside Shopify:** One Capterra reviewer found non-Shopify setups awkward.
+- **Product changes:** Another reviewer had to move tools after Yotpo retired products they relied on.
 - **No store reviews:** Store-level Google reviews need a separate tool.
 
 Capterra rating: 4.5/5 (383 reviews, checked Dec 2026)

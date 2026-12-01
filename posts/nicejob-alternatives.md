@@ -9,7 +9,7 @@ featured: false
 
 NiceJob is a reputation marketing platform for service businesses. It automates review requests after a job, shows reviews on your website with widgets, writes AI replies to reviews and runs NPS surveys. It serves home services, professional services, auto and moving, and beauty and wellness businesses, and it connects to Jobber, Housecall Pro, ServiceTitan, QuickBooks, Square and more. Paystone, a payments and customer engagement company, bought NiceJob in 2021. NiceJob also has a franchise offering with one dashboard across locations.
 
-Users like it. NiceJob holds a 4.9 out of 5 on Capterra, and many reviewers say it brings in more reviews with little effort. The complaints are smaller but real. Some reviewers want more control over how review displays look. One mentions bugs and limited customization. Another was caught off guard by how often review requests were sent. For a home services brand moving from a handful of locations to dozens, the bigger questions are about scale: can each location's reviews be routed to the right manager, can you compare locations side by side, and what happens after a one-star review?
+Users like it. NiceJob holds a 4.9 out of 5 on Capterra, and many reviewers say it brings in more reviews with little effort. The complaints are smaller but real. One reviewer wants more control over how review displays look. Another mentions bugs and limited customization. Another was caught off guard by how often review requests were sent. For a home services brand moving from a handful of locations to dozens, the bigger questions are about scale: can each location's reviews be routed to the right manager, can you compare locations side by side, and what happens after a one-star review?
 
 We judged each alternative on review monitoring, AI replies, review requests, analytics by location and fit for home services and local service brands. Some picks are review platforms. Others are field service tools with review features built in.
 
@@ -72,7 +72,7 @@ Birdeye's review tools run on AI agents. The Review Response Agent drafts replie
 
 **Cons**
 
-- **Learning curve:** Some Capterra reviewers say it takes time to learn.
+- **Learning curve:** One Capterra reviewer said it can be complex to learn at first.
 - **Lots of features:** One reviewer said it offered more than they needed.
 
 Capterra rating: 4.7/5 (712 reviews, checked Dec 2026)

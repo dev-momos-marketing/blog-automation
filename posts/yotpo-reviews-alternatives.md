@@ -9,7 +9,7 @@ featured: false
 
 Yotpo Reviews is a reviews platform for ecommerce brands. It collects product reviews and photos after an order, shows them on product pages, and syndicates them to Google Shopping and to retail partners like Walmart, Macy's and Target. In August 2025, Yotpo said it would shut down its own email and SMS products in December 2025 so it could focus on Reviews and Loyalty.
 
-That focus suits the online store. It leaves a gap for retailers that also run physical stores. Yotpo's reviews page is about product reviews and syndication, and it does not mention Google Business Profile or store-level reviews. But a shopper who has a bad visit to one of your stores leaves a Google review on that store's profile, and someone has to answer it. On Capterra, Yotpo users raise other points too: some find integration awkward outside Shopify, some want better reporting, and a few who moved their email and SMS to Yotpo say they had to switch again when those products were retired.
+That focus suits the online store. It leaves a gap for retailers that also run physical stores. Yotpo's reviews page is about product reviews and syndication, and it does not mention Google Business Profile or store-level reviews. But a shopper who has a bad visit to one of your stores leaves a Google review on that store's profile, and someone has to answer it. Capterra reviews raise other points too. One user found integration awkward outside Shopify and wanted better reporting. Another moved their email and SMS to Yotpo and then had to switch again when those products were retired.
 
 We judged each alternative on review monitoring across stores and sites, AI replies, review requests, analytics by location and fit for retail brands that sell both online and in stores. Some picks replace Yotpo for product reviews. Others sit next to it and cover your stores.
 
@@ -72,7 +72,7 @@ Birdeye has moved toward AI agents. A Review Response Agent drafts replies from 
 
 **Cons**
 
-- **Learning curve:** Some Capterra reviewers say it takes time to learn.
+- **Learning curve:** One Capterra reviewer said it can be complex to learn at first.
 - **Lots of features:** One reviewer said it offered more than they needed, which can slow down a lean team.
 
 Capterra rating: 4.7/5 (712 reviews, checked Dec 2026)
@@ -99,7 +99,7 @@ Its Reviews product sends review requests by SMS or email after a visit and show
 **Cons**
 
 - **Harder to move around:** One Capterra reviewer said the platform is less easy to get around as it has added features.
-- **Occasional glitches:** Some reviewers mention the software can be glitchy now and then.
+- **Occasional glitches:** One reviewer said the software can be glitchy now and then.
 - **Product reviews not covered:** You would still need a separate tool for product reviews on your site.
 
 Capterra rating: 4.4/5 (184 reviews, checked Dec 2026)
