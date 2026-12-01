@@ -26,14 +26,14 @@ We judged each tool on review monitoring across hotel sites, AI replies, review 
 
 Momos is a review management platform for brands with many locations. It started with large restaurant chains and has since expanded to multi-location brands in every industry. Its AI replies to reviews in a brand-approved voice, and a single inbox gathers reviews from Google, Yelp, Tripadvisor and more.
 
-Birdeye spreads across many tools. Momos stays focused on reviews and the guest behind each one. A bad review can start a recovery process where the local team reaches out, an offer or credit can be issued, and a follow-up survey asks the guest to update their public review.
+Birdeye spreads across many tools. Momos stays focused on reviews and the guest behind each one. A bad review can start a recovery process where the local team reaches out, an offer or credit can be issued, and a follow-up survey checks whether the fix worked.
 
 **Key features**
 
 - **AI Review Manager:** Writes brand-approved replies, and Momos says it delivers a 100% response rate. See the [AI Review Manager](https://www.momos.com/product/ai-review-manager).
 - **Unified Inbox:** Gathers reviews from every property and channel, including Tripadvisor, with AI tagging, categories and real-time alerts.
 - **Alfie, the Experience Agent:** Replies in minutes in your brand voice, remembers each guest's past visits and issues, and hands hard cases to a person.
-- **Review-triggered recovery:** A bad public review can trigger a recovery form, local staff respond, and a CSAT survey prompts the guest to update their review.
+- **Review-triggered recovery:** A bad public review can trigger a recovery form, local staff respond, and a CSAT survey checks whether the fix worked.
 - **Rockie, the Intelligence Agent:** Answers plain-language questions about review data and surfaces trends by location.
 - **Live translation:** Each property can reply in the reviewer's language.
 

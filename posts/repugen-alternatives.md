@@ -26,7 +26,7 @@ We judged each alternative on review monitoring, AI replies, review requests, an
 
 Momos is a review and customer experience platform for brands with many locations. It began with large restaurant chains and has grown into multi-location brands across industries. RepuGen gives practices AI reply drafts. Momos goes further on automation: its AI writes brand-approved replies for every location, and Momos says it delivers a 100% response rate.
 
-The [AI Review Manager](https://www.momos.com/product/ai-review-manager) handles the replies. Alfie, the Experience Agent, answers in minutes in the brand's voice, remembers each customer's past visits and issues, and hands hard cases to a person on your team. When a bad public review comes in, Momos can send a recovery form so the local team can follow up, then a CSAT survey that prompts the customer to update the review.
+The [AI Review Manager](https://www.momos.com/product/ai-review-manager) handles the replies. Alfie, the Experience Agent, answers in minutes in the brand's voice, remembers each customer's past visits and issues, and hands hard cases to a person on your team. When a bad public review comes in, Momos can send a recovery form so the local team can follow up, then a CSAT survey that checks whether the fix worked.
 
 **Key features**
 

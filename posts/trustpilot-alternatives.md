@@ -27,7 +27,7 @@ There is also a bigger question for brands with physical locations. Trustpilot's
 
 Momos is a customer experience platform for multi-location brands. It started with large restaurant chains and now works with brands in every industry. Trustpilot builds trust on its own review site. Momos works on the reviews customers already leave about each of your locations on sites like Google, Yelp and Tripadvisor, and helps every location answer them fast.
 
-The [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes brand-approved replies, and Momos says it delivers a 100% response rate. Alfie, the Experience Agent, replies in minutes in your brand voice, remembers each customer's past visits and issues, and hands hard cases to a person. When a review is bad, Momos can trigger a recovery flow that ends with a survey asking the customer to update their public review.
+The [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes brand-approved replies, and Momos says it delivers a 100% response rate. Alfie, the Experience Agent, replies in minutes in your brand voice, remembers each customer's past visits and issues, and hands hard cases to a person. When a review is bad, Momos can trigger a recovery flow that ends with a survey that checks whether the fix worked.
 
 **Key features**
 

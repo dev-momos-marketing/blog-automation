@@ -27,7 +27,7 @@ We judged each alternative on review monitoring, AI replies, review requests, an
 
 Momos is a review and customer experience platform for brands with many locations. It started with large restaurant chains and has expanded to multi-location brands across industries. Feefo centers on collecting verified reviews through its own forms. Momos centers on the reviews already arriving on Google, Yelp, Tripadvisor and other sites, and makes sure every one gets a brand-approved reply.
 
-The [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes those replies, and Momos says it delivers a 100% response rate. Alfie, the Experience Agent, replies in minutes, remembers each customer's past visits and issues, and passes hard cases to a person. A bad public review can also trigger a recovery workflow: the local team follows up, an offer or credit can be issued through the POS, loyalty program or natively, and a CSAT survey asks the customer to update the review.
+The [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes those replies, and Momos says it delivers a 100% response rate. Alfie, the Experience Agent, replies in minutes, remembers each customer's past visits and issues, and passes hard cases to a person. A bad public review can also trigger a recovery workflow: the local team follows up, an offer or credit can be issued through the POS, loyalty program or natively, and a CSAT survey checks whether the fix worked.
 
 **Key features**
 
@@ -180,7 +180,7 @@ Compared with Feefo, ReviewTrackers is built around reviews on public sites, wit
 **Key features**
 
 - **Review solicitation:** Automated review request campaigns.
-- **AI Review Response:** Listed as a feature on its plans page.
+- **AI Review Response:** Listed as a Feefo feature.
 - **Keywords and alerts:** Get notified about reviews that matter.
 - **Experience Analysis:** Natural language processing to find what customers really think.
 - **Competitor Insights:** Compare against nearby competitors.
@@ -259,4 +259,4 @@ REVIEWS.io and Feefo are close rivals for retailers. REVIEWS.io suits brands tha
 - Momos, Birdeye, Uberall and Yext are built to answer public reviews across many locations.
 - Trustpilot and REVIEWS.io are the closest matches for brands that want verified review collection.
 - ReviewTrackers is still sold under its own name after InMoment, Press Ganey Forsta and Qualtrics deals.
-- Momos adds review-triggered recovery that follows up with unhappy reviewers and prompts them to update their review.
+- Momos adds review-triggered recovery that follows up with unhappy reviewers and checks whether the fix worked.

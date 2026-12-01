@@ -26,13 +26,13 @@ We judged each tool on review monitoring, AI replies, review requests, analytics
 
 Momos is a review management platform for brands with many locations. It started with large restaurant chains and has since expanded to multi-location brands in every industry. It uses AI to reply to every review in a brand-approved voice and gives each store a clear view of what customers praise or complain about.
 
-Birdeye covers a wide set of marketing and front desk tools. Momos keeps its focus on reviews and the customer behind each one. A bad review can start a recovery flow: a store manager reaches out, an offer or credit can go out through your POS or loyalty program, and a follow-up survey asks the shopper to update their review.
+Birdeye covers a wide set of marketing and front desk tools. Momos keeps its focus on reviews and the customer behind each one. A bad review can start a recovery flow: a store manager reaches out, an offer or credit can go out through your POS or loyalty program, and a follow-up survey checks whether the fix worked.
 
 **Key features**
 
 - **AI Review Manager:** Writes brand-approved replies, and Momos says it delivers a 100% response rate.
 - **Unified Inbox:** Brings reviews from every store and channel, such as Google and Yelp, into one place with AI tagging, categories and real-time alerts.
-- **Review-triggered recovery:** A bad public review can trigger a recovery form, local managers respond, offers or credits can be issued, and a CSAT survey prompts the customer to update their review. See [customer recovery](https://www.momos.com/product/customer-recovery).
+- **Review-triggered recovery:** A bad public review can trigger a recovery form, local managers respond, offers or credits can be issued, and a CSAT survey checks whether the fix worked. See [customer recovery](https://www.momos.com/product/customer-recovery).
 - **Rockie, the Intelligence Agent:** Answers plain-language questions about review data and surfaces trends by location.
 - **Location dashboards:** Show which topics push ratings up or down at each store and where problems cluster.
 - **Live translation:** Each store can reply in the reviewer's language.

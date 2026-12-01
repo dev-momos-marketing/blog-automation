@@ -32,7 +32,7 @@ The [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes 
 
 - **Unified Inbox:** Reviews from every location and channel, including Google, Yelp and Tripadvisor, with AI tagging, categorization and real-time alerts.
 - **Alfie, the Experience Agent:** Brand-voice replies in minutes, with hand-off to a human for hard cases.
-- **Review-triggered recovery:** A bad review can trigger a recovery form. Local operators respond, offers or credits go out through the POS, loyalty program or natively, and a CSAT survey asks the customer to update their review.
+- **Review-triggered recovery:** A bad review can trigger a recovery form. Local operators respond, offers or credits go out through the POS, loyalty program or natively, and a CSAT survey checks whether the fix worked.
 - **Rockie, the Intelligence Agent:** Plain-language answers about review data, with trends by location.
 - **Location dashboards:** See which topics move ratings at each location and where incidents cluster.
 - **Live translation:** Reply in the reviewer's language.
@@ -41,7 +41,7 @@ The [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes 
 
 - **Proven at high location counts:** Momos customers include the #2 burger brand in the world, with 6,500+ locations.
 - **Big time savings:** Just Salad, a restaurant chain, cut response times by 99% and saves 1,200 hours a month.
-- **Recovery built in:** Bad reviews can lead to a fix and a request to update the review.
+- **Recovery built in:** Bad reviews can lead to a fix and a follow-up survey.
 
 **Cons**
 
@@ -63,7 +63,7 @@ GatherUp sends review requests by email and SMS after a completed job, using CRM
 - **AI review responses:** Drafts for approval, with no automatic replies to negative reviews.
 - **Policy screening:** Reviews are screened for possible policy violations.
 - **AI insights:** Feedback grouped into themes and sentiment patterns.
-- **Competitor comparison:** Compare against local competitors, up to 15 depending on plan.
+- **Competitor comparison:** Compare against local competitors, up to 15 depending on setup.
 
 **Pros**
 

@@ -26,7 +26,7 @@ We judged each alternative on review monitoring, AI replies, review requests, an
 
 Momos is a review and customer experience platform for brands with many locations. It started with large restaurant chains and has grown to multi-location brands across industries. ReviewTrackers is strongest at monitoring and analysis. Momos puts the weight on action: replying to every review in the brand's voice, then working to win back the customer behind a bad one.
 
-Momos's AI Review Manager writes brand-approved replies, and Momos says it delivers a 100% response rate. Alfie, the Experience Agent, replies in minutes, remembers each customer's past visits and issues, and hands hard cases to a person. With [review-triggered customer recovery](https://www.momos.com/product/customer-recovery), a bad public review can send the customer a recovery form. Local operators respond, offers or credits can go out through the POS, loyalty program or natively, and a CSAT survey follows that prompts the customer to update their public review.
+Momos's AI Review Manager writes brand-approved replies, and Momos says it delivers a 100% response rate. Alfie, the Experience Agent, replies in minutes, remembers each customer's past visits and issues, and hands hard cases to a person. With [review-triggered customer recovery](https://www.momos.com/product/customer-recovery), a bad public review can send the customer a recovery form. Local operators respond, offers or credits can go out through the POS, loyalty program or natively, and a CSAT survey follows that checks whether the fix worked.
 
 **Key features**
 
@@ -235,4 +235,4 @@ ReviewTrackers centers on monitoring and analytics. Podium centers on the custom
 - Reviewers mention hard replies on some sites, late Yelp alerts and fixed request email text.
 - Reputation, Yext and Birdeye suit large networks, and Uberall suits franchises that need per-location brand voice.
 - Alchemer Reputation Management adds an AI assistant that helps request removal of problematic reviews.
-- Momos says its AI delivers a 100% response rate and can trigger recovery that prompts unhappy customers to update their review.
+- Momos says its AI delivers a 100% response rate and can trigger recovery that checks whether the fix worked.

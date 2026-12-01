@@ -26,7 +26,7 @@ We judged each alternative on review monitoring across sites, the quality of AI 
 
 Momos is a customer experience platform for brands with many locations. It began with large restaurant chains and has since expanded to multi-location brands in every industry. Reputation spreads across many modules. Momos puts its weight on the review itself: answering it fast, finding what drives it, and turning a bad review into a recovered customer.
 
-Its AI agent, Alfie, replies in minutes in your brand voice. It remembers each customer's past visits and issues and passes hard cases to a person. Momos also ties reviews to [customer recovery](https://www.momos.com/product/customer-recovery). A bad public review can trigger a recovery form, a local response and an offer or credit. A CSAT survey then follows and prompts the customer to update their public review.
+Its AI agent, Alfie, replies in minutes in your brand voice. It remembers each customer's past visits and issues and passes hard cases to a person. Momos also ties reviews to [customer recovery](https://www.momos.com/product/customer-recovery). A bad public review can trigger a recovery form, a local response and an offer or credit. A CSAT survey then follows and checks whether the fix worked.
 
 **Key features**
 

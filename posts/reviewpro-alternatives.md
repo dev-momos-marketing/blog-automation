@@ -37,7 +37,7 @@ The [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes 
 - **AI Review Manager:** Brand-approved AI replies, with a 100% response rate claimed by Momos.
 - **Alfie, the Experience Agent:** Replies in minutes, remembers each guest's past visits and issues, and escalates hard cases to a human.
 - **Rockie, the Intelligence Agent:** Answers questions about review data in plain language and surfaces trends by location.
-- **Review-triggered recovery:** A bad review can trigger a recovery form, local teams follow up, offers or credits can be issued, and a CSAT survey prompts the guest to update the review.
+- **Review-triggered recovery:** A bad review can trigger a recovery form, local teams follow up, offers or credits can be issued, and a CSAT survey checks whether the fix worked.
 - **Live translation:** Each property can reply in the reviewer's language.
 
 **Pros**
@@ -240,7 +240,7 @@ List the exact problems you have with ReviewPro today. If surveys are the issue,
 
 Decide how much you want AI to do. Some tools only suggest replies. Others, like Momos, MARA and Birdeye, can reply on their own within rules you set. Check how each one handles your brand voice and your languages.
 
-Check what happens after a bad review. Case management, ticketing and guest recovery vary a lot. Momos links bad reviews to a recovery flow that ends with a prompt to update the review.
+Check what happens after a bad review. Case management, ticketing and guest recovery vary a lot. Momos links bad reviews to a recovery flow that ends with a survey that checks whether the fix worked.
 
 Map your integrations before the demo. PMS, CRM and guest messaging links matter for hotels. Customer Alliance and MARA list hotel system integrations on their sites.
 

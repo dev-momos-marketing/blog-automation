@@ -27,13 +27,13 @@ We judged each alternative on review monitoring, AI replies, review requests, an
 
 Momos is a review and customer experience platform for brands with many locations. It started with large restaurant chains and now works with multi-location brands across industries. Where Swell is built around healthcare workflows, Momos is built around one goal: answering every review at every location in the brand's voice, then turning bad reviews into recovered customers.
 
-The core is the [AI Review Manager](https://www.momos.com/product/ai-review-manager), which writes brand-approved replies. Momos says it delivers a 100% response rate. Alfie, the Experience Agent, replies in minutes, remembers each customer's past visits and issues, and hands hard cases to a person. When a bad public review comes in, Momos can trigger a recovery form so the local team can follow up. A CSAT survey goes out after the issue is handled and prompts the customer to update the public review.
+The core is the [AI Review Manager](https://www.momos.com/product/ai-review-manager), which writes brand-approved replies. Momos says it delivers a 100% response rate. Alfie, the Experience Agent, replies in minutes, remembers each customer's past visits and issues, and hands hard cases to a person. When a bad public review comes in, Momos can trigger a recovery form so the local team can follow up. A CSAT survey goes out after the issue is handled and checks whether the fix worked.
 
 **Key features**
 
 - **Unified Inbox:** Reviews from every location and channel, such as Google, Yelp and Tripadvisor, land in one place with AI tagging, categories and real-time alerts.
 - **Alfie, the Experience Agent:** Replies in minutes in the brand's voice, recalls past visits and issues, and escalates hard cases to a human.
-- **Review-triggered recovery:** A bad review can trigger a recovery form, an offer or credit, and a follow-up CSAT survey that asks the customer to update their review.
+- **Review-triggered recovery:** A bad review can trigger a recovery form, an offer or credit, and a follow-up CSAT survey that checks whether the fix worked.
 - **Rockie, the Intelligence Agent:** Answers questions about review and customer data in plain language and surfaces trends by location.
 - **Location dashboards:** Show which topics push ratings up or down at each location and where incidents cluster.
 - **Live translation:** Each location can reply in the reviewer's language.

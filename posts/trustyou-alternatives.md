@@ -36,7 +36,7 @@ Its [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes 
 - **Unified Inbox:** Reviews from every location and channel, including Google, Yelp and Tripadvisor, land in one place with AI tagging, categories and real-time alerts.
 - **AI Review Manager:** Brand-approved AI replies go out on every review, with a 100% response rate claimed by Momos.
 - **Alfie, the Experience Agent:** Replies in minutes, is trained on the brand's voice, remembers past visits and issues, and passes hard cases to a human.
-- **Review-triggered recovery:** A bad public review can trigger a recovery form, local teams respond, offers can be issued, and a follow-up CSAT survey prompts the guest to update their review.
+- **Review-triggered recovery:** A bad public review can trigger a recovery form, local teams respond, offers can be issued, and a follow-up CSAT survey checks whether the fix worked.
 - **Rockie, the Intelligence Agent:** Answers plain-language questions about review data and surfaces trends by location.
 - **Live translation:** Each property can reply in the reviewer's language.
 

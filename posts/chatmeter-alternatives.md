@@ -32,7 +32,7 @@ The [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes 
 
 - **AI Review Manager:** Brand-approved AI replies for every location, with a 100% response rate according to Momos.
 - **Unified Inbox:** Reviews from Google, Yelp, Tripadvisor and more in one place, with AI tagging, categories and real-time alerts.
-- **Review-triggered recovery:** A bad public review can trigger a recovery form, a local response, an offer or credit, and a CSAT survey that prompts the customer to update the review.
+- **Review-triggered recovery:** A bad public review can trigger a recovery form, a local response, an offer or credit, and a CSAT survey that checks whether the fix worked.
 - **Rockie, the Intelligence Agent:** Ask about review and customer data in plain language and see trends by location.
 - **Location dashboards:** See which topics move ratings at each location and where incidents cluster.
 - **Live translation:** Reply in the reviewer's language at every location.

@@ -35,7 +35,7 @@ Its [AI Review Manager](https://www.momos.com/product/ai-review-manager) sends b
 - **Unified Inbox:** Reviews from every location and channel in one place, with AI tagging, categories and real-time alerts.
 - **AI Review Manager:** Brand-approved AI replies on every review, with a 100% response rate claimed by Momos.
 - **Alfie, the Experience Agent:** Remembers each customer's past visits and issues, which helps with repeat service customers.
-- **Review-triggered recovery:** A bad public review can trigger a recovery form, the local store responds, offers or credits can be issued, and a CSAT survey prompts the customer to update the review.
+- **Review-triggered recovery:** A bad public review can trigger a recovery form, the local store responds, offers or credits can be issued, and a CSAT survey checks whether the fix worked.
 - **Rockie, the Intelligence Agent:** Answers plain-language questions about review data and surfaces trends by location.
 - **Location dashboards:** Show which topics push ratings up or down at each rooftop and where incidents cluster.
 

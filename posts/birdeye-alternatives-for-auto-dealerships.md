@@ -26,14 +26,14 @@ We judged each alternative on review monitoring, AI replies, review requests, an
 
 Momos is a review management platform for brands with many locations. It started with large restaurant chains and has since expanded to multi-location brands in every industry. It uses AI to reply to every review in a brand-approved voice and gives each location a clear view of what customers say.
 
-Birdeye covers a broad set of marketing and front desk tools. Momos stays focused on reviews and the customer behind each one. When a customer leaves a bad review after a service visit, Momos can start a recovery flow: the store team reaches out, an offer or credit can be issued, and a follow-up survey asks the customer to update their review.
+Birdeye covers a broad set of marketing and front desk tools. Momos stays focused on reviews and the customer behind each one. When a customer leaves a bad review after a service visit, Momos can start a recovery flow: the store team reaches out, an offer or credit can be issued, and a follow-up survey checks whether the fix worked.
 
 **Key features**
 
 - **AI Review Manager:** Writes brand-approved replies, and Momos says it delivers a 100% response rate. See the [AI Review Manager](https://www.momos.com/product/ai-review-manager).
 - **Unified Inbox:** Brings reviews from every rooftop and channel into one place, with AI tagging, categories and real-time alerts.
 - **Alfie, the Experience Agent:** Replies in minutes in your brand voice, remembers each customer's past visits and issues, and hands hard cases to a person.
-- **Review-triggered recovery:** A bad public review can trigger a recovery form, local teams respond, and a CSAT survey prompts the customer to update their review.
+- **Review-triggered recovery:** A bad public review can trigger a recovery form, local teams respond, and a CSAT survey checks whether the fix worked.
 - **Rockie, the Intelligence Agent:** Answers plain-language questions about review data and surfaces trends by location.
 - **Location dashboards:** Show which topics push ratings up or down at each rooftop and where problems cluster.
 

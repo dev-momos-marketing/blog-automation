@@ -32,7 +32,7 @@ The [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes 
 
 - **Unified Inbox:** Reviews from every location and channel in one place, with AI tagging, categorization and real-time alerts.
 - **Alfie, the Experience Agent:** Brand-voice replies in minutes, with hard cases passed to a human.
-- **Review-triggered recovery:** A bad review can trigger a recovery form, local operators respond, and offers or credits can be issued through the POS, loyalty program or natively. A CSAT survey then prompts the customer to update their review.
+- **Review-triggered recovery:** A bad review can trigger a recovery form, local operators respond, and offers or credits can be issued through the POS, loyalty program or natively. A CSAT survey then checks whether the fix worked.
 - **Location dashboards:** See which topics push ratings up or down at each location and where incidents cluster.
 - **Rockie, the Intelligence Agent:** Ask questions about review data in plain language and see trends by location.
 - **Live translation:** Locations can reply in the reviewer's language.
@@ -134,7 +134,7 @@ Capterra rating: 4.8/5 (336 reviews, checked Dec 2026)
 
 GatherUp is an AI reputation management platform for local businesses, multi-location brands and agencies. Its examples include auto repair shops and veterinary clinics. Compared with NiceJob, it puts more weight on cross-location reporting and on screening reviews.
 
-Requests go out by email and SMS after a completed job, using CRM or POS data. GatherUp screens incoming reviews for policy violations. Its AI drafts replies for approval and never auto-answers negative reviews. Insights group feedback into themes, and you can compare your reputation with up to 15 local competitors depending on plan.
+Requests go out by email and SMS after a completed job, using CRM or POS data. GatherUp screens incoming reviews for policy violations. Its AI drafts replies for approval and never auto-answers negative reviews. Insights group feedback into themes, and you can compare your reputation with up to 15 local competitors depending on setup.
 
 **Key features**
 
@@ -237,7 +237,7 @@ It sends review requests after every job or payment, with AI-personalized messag
 
 **Test AI replies on real reviews.** Pull five reviews from different locations, including a one-star review. See how each tool drafts replies and what approval rules you can set.
 
-**Ask what happens after a bad review.** Look for a way to follow up with the customer, fix the problem and ask them to update their review.
+**Ask what happens after a bad review.** Look for a way to follow up with the customer, fix the problem and check that it stayed fixed.
 
 ## Key takeaways
 

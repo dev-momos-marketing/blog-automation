@@ -32,7 +32,7 @@ The [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes 
 
 - **Unified Inbox:** Reviews from every location and channel in one place, with AI tagging, categorization and real-time alerts.
 - **Alfie, the Experience Agent:** Fast, brand-voice replies with hand-off to a person for hard cases.
-- **Review-triggered recovery:** A bad public review can trigger a recovery form. Local operators respond, offers or credits can go out through the POS, loyalty program or natively, and a CSAT survey prompts the customer to update their review.
+- **Review-triggered recovery:** A bad public review can trigger a recovery form. Local operators respond, offers or credits can go out through the POS, loyalty program or natively, and a CSAT survey checks whether the fix worked.
 - **Location dashboards:** See which topics push ratings up or down at each location and where incidents cluster.
 - **Rockie, the Intelligence Agent:** Plain-language questions about customer and review data.
 - **Live translation:** Locations can reply in the reviewer's language.
@@ -143,7 +143,7 @@ Requests go out by email and SMS after a job, using CRM or POS data. Reviews are
 - **AI replies with approval:** No automatic replies to negative reviews.
 - **Policy screening:** Flags reviews that may break platform rules.
 - **Cross-location reporting:** Compare sites with standard workflows.
-- **Competitor comparison:** Up to 15 local competitors, depending on plan.
+- **Competitor comparison:** Up to 15 local competitors, depending on setup.
 
 **Pros**
 
@@ -241,7 +241,7 @@ A reviews dashboard shows rating trends and alerts you to new reviews. You can r
 
 **Match your job software.** Make sure review requests fire from the system each location uses, whether that's ServiceTitan, Jobber, Housecall Pro or something else.
 
-**Plan for recovery.** A reply is public. Ask how each tool helps the local team follow up with the unhappy customer and ask them to update their review.
+**Plan for recovery.** A reply is public. Ask how each tool helps the local team follow up with the unhappy customer and fix the problem.
 
 ## Key takeaways
 

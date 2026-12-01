@@ -27,7 +27,7 @@ For brands whose revenue happens in stores, branches, dealerships, gyms or offic
 
 Momos is a review and customer experience platform for brands with many locations. It started with large restaurant chains and now serves multi-location brands across industries. REVIEWS.io helps you gather reviews for your website. Momos manages the public reviews on Google, Yelp, Tripadvisor and other sites for every location, and makes sure each one gets a reply.
 
-Its [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes brand-approved replies, and Momos says it delivers a 100% response rate. Alfie, the Experience Agent, replies in minutes, remembers each customer's past visits and issues, and passes hard cases to a person. For bad reviews, Momos can launch a recovery flow. The local team responds, an offer or credit can go out through the POS, loyalty program or natively, and a CSAT survey asks the customer to update their public review.
+Its [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes brand-approved replies, and Momos says it delivers a 100% response rate. Alfie, the Experience Agent, replies in minutes, remembers each customer's past visits and issues, and passes hard cases to a person. For bad reviews, Momos can launch a recovery flow. The local team responds, an offer or credit can go out through the POS, loyalty program or natively, and a CSAT survey checks whether the fix worked.
 
 **Key features**
 
@@ -255,4 +255,4 @@ Compared with REVIEWS.io, Synup is built for local visibility. It also offers wh
 - Some G2 and Capterra reviewers report slow support and errors when moving reviews.
 - Feefo and Trustpilot are the closest swaps for verified, per-branch review collection.
 - Birdeye, Uberall, Yext and Reputation are built to manage public reviews across many locations.
-- Momos says its AI delivers a 100% response rate, and it can trigger recovery that prompts unhappy customers to update their review.
+- Momos says its AI delivers a 100% response rate, and it can trigger recovery that checks whether the fix worked.

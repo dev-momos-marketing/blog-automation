@@ -26,7 +26,7 @@ We judged each alternative on five things: review monitoring across Google and h
 
 Momos is a review management platform built for brands with many locations. It started with large restaurant chains and has since expanded to multi-location brands in every industry. Its core is AI that replies to reviews in a brand-approved voice, a single inbox for every location, and a recovery flow for unhappy reviewers.
 
-Where Birdeye spreads across marketing, front desk and survey tools, Momos stays focused on reviews and what happens after a bad one. A one-star review can start a recovery process that ends with a survey and a prompt for the patient to update their public review. Its AI agents also answer questions about your review data in plain language, which helps a regional director who manages dozens of clinics.
+Where Birdeye spreads across marketing, front desk and survey tools, Momos stays focused on reviews and what happens after a bad one. A one-star review can start a recovery process that ends with a survey that checks whether the issue was resolved. Its AI agents also answer questions about your review data in plain language, which helps a regional director who manages dozens of clinics.
 
 **Key features**
 
@@ -34,7 +34,7 @@ Where Birdeye spreads across marketing, front desk and survey tools, Momos stays
 - **Unified Inbox:** Pulls reviews from every location and channel, such as Google and Yelp, into one place with AI tagging, categories and real-time alerts.
 - **Alfie, the Experience Agent:** Replies in minutes in your brand voice, remembers each customer's past visits and issues, and hands hard cases to a human.
 - **Rockie, the Intelligence Agent:** Answers plain-language questions about review data and surfaces trends by location.
-- **Review-triggered recovery:** A bad public review can trigger a recovery form, local staff respond, and a CSAT survey follows that prompts the customer to update their review.
+- **Review-triggered recovery:** A bad public review can trigger a recovery form, local staff respond, and a CSAT survey follows that checks whether the fix worked.
 - **Live translation:** Each location can reply in the reviewer's language.
 
 **Pros**

@@ -32,7 +32,7 @@ The [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes 
 
 - **Unified Inbox:** Reviews from every location and channel land in one place, with AI tagging, categorization and real-time alerts.
 - **AI replies:** Alfie answers reviews in minutes in your brand voice and passes tricky cases to a human.
-- **Review-triggered recovery:** A bad public review can trigger a recovery form, local staff respond, and offers or credits can go out through your POS, loyalty program or natively. A CSAT survey follows and prompts the customer to update their public review.
+- **Review-triggered recovery:** A bad public review can trigger a recovery form, local staff respond, and offers or credits can go out through your POS, loyalty program or natively. A CSAT survey follows and checks whether the fix worked.
 - **Location dashboards:** See which topics push ratings up or down at each store and where incidents cluster.
 - **Rockie, the Intelligence Agent:** Ask questions about review and customer data in plain language and see trends by location.
 - **Live translation:** Each store can reply in the reviewer's language.
@@ -40,7 +40,7 @@ The [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes 
 **Pros**
 
 - **Proven at scale:** Momos customers include the #2 burger brand in the world, with 6,500+ locations. That is a restaurant brand, but it shows the platform runs at large store counts.
-- **Goes past the reply:** Recovery flows tie a bad review to an offer and a follow-up survey that asks the customer to update their review.
+- **Goes past the reply:** Recovery flows tie a bad review to an offer and a follow-up survey that checks whether the fix worked.
 - **Faster responses:** Just Salad, a restaurant chain, cut response times by 99% and saves 1,200 hours a month.
 
 **Cons**

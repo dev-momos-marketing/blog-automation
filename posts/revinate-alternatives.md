@@ -29,14 +29,14 @@ Here are the picks:
 
 Momos is an AI platform for brands with many locations. It started with large restaurant chains and now serves multi-location brands across industries, including hospitality. Revinate Feedback is one part of a hotel marketing and data suite. Momos is built around the review itself: reply to every review in the brand's voice, learn from it, and win back the guest when something went wrong.
 
-Momos's [AI Review Manager](https://www.momos.com/product/ai-review-manager) sends brand-approved AI replies, and Momos says it delivers a 100% response rate. Alfie, the Experience Agent, replies in minutes and remembers each guest's past visits and issues. When a bad review comes in, Momos can trigger a recovery flow that ends with a prompt to update the public review.
+Momos's [AI Review Manager](https://www.momos.com/product/ai-review-manager) sends brand-approved AI replies, and Momos says it delivers a 100% response rate. Alfie, the Experience Agent, replies in minutes and remembers each guest's past visits and issues. When a bad review comes in, Momos can trigger a recovery flow that ends with a survey that checks whether the fix worked.
 
 **Key features**
 
 - **Unified Inbox:** Reviews from every location and channel, including Google, Yelp and Tripadvisor, with AI tagging, categories and real-time alerts.
 - **AI Review Manager:** Brand-approved replies on every review, with a 100% response rate claimed by Momos.
 - **Alfie, the Experience Agent:** Trained on your voice, replies in minutes, and hands hard cases to a human.
-- **Review-triggered recovery:** A recovery form, follow-up from local teams, offers or credits through the POS, loyalty program or natively, and a CSAT survey that prompts the guest to update the review.
+- **Review-triggered recovery:** A recovery form, follow-up from local teams, offers or credits through the POS, loyalty program or natively, and a CSAT survey that checks whether the fix worked.
 - **Location dashboards:** Show which topics push ratings up or down at each location and where incidents cluster.
 - **Live translation:** Each property can reply in the reviewer's language.
 

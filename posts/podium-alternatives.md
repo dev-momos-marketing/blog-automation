@@ -26,14 +26,14 @@ We judged each alternative on five things: how well it monitors reviews across s
 
 Momos is a customer experience platform for brands with many locations. It started with large restaurant chains and now works with multi-location brands in every industry. Where Podium centers on messaging and leads, Momos centers on what happens after a review: replying fast, spotting patterns by location and fixing the problem behind a bad review.
 
-The [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes brand-approved replies, and Momos says it delivers a 100% response rate. Its AI agent, Alfie, replies in minutes in the brand's voice, remembers each customer's past visits and issues, and hands hard cases to a person. A bad public review can also trigger a recovery flow: the customer gets a form, the local team responds, and an offer or credit can go out. A CSAT survey follows and prompts the customer to update their public review.
+The [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes brand-approved replies, and Momos says it delivers a 100% response rate. Its AI agent, Alfie, replies in minutes in the brand's voice, remembers each customer's past visits and issues, and hands hard cases to a person. A bad public review can also trigger a recovery flow: the customer gets a form, the local team responds, and an offer or credit can go out. A CSAT survey follows and checks whether the fix worked.
 
 **Key features**
 
 - **AI Review Manager:** Brand-approved AI replies across every location, with a 100% response rate according to Momos.
 - **Unified Inbox:** Reviews from Google, Yelp, Tripadvisor and more in one place, with AI tagging, categories and real-time alerts.
 - **Alfie, the Experience Agent:** Replies in minutes in your brand voice, remembers past visits and issues, and passes tricky cases to a human.
-- **Review-triggered recovery:** A bad review can start a recovery form, an offer or credit, and a follow-up survey that asks the customer to update their review.
+- **Review-triggered recovery:** A bad review can start a recovery form, an offer or credit, and a follow-up survey that checks whether the fix worked.
 - **Rockie, the Intelligence Agent:** Answers questions about review and customer data in plain language and surfaces trends by location.
 - **Location dashboards:** Show which topics push ratings up or down at each location and where incidents cluster.
 
@@ -257,7 +257,7 @@ Capterra rating: 4.9/5 (282 reviews, checked Dec 2026)
 
 **Test the AI replies on your own reviews.** Ask each vendor to draft replies to ten of your real reviews, including a few angry ones. Check the tone, whether it follows your rules, and whether you can require approval for negative reviews.
 
-**Ask what happens after a bad review.** A reply is only the start. Look for routing, tickets or a recovery flow that gets the customer back and gives them a reason to update their review.
+**Ask what happens after a bad review.** A reply is only the start. Look for routing, tickets or a recovery flow that gets the customer back.
 
 **Check support and contract terms before you sign.** Support and cancellation were common complaints in Podium's Capterra reviews. Ask every vendor who your contact will be, how fast they respond, and how renewals and cancellations work.
 

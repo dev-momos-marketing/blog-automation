@@ -26,7 +26,7 @@ We judged each alternative on review monitoring, AI replies, review request tool
 
 Momos is a customer experience platform for multi-location brands. It started with large restaurant chains and has grown into brands in every industry. GatherUp is strong at asking for reviews. Momos puts more weight on what happens after a review comes in: replying fast in your brand voice, showing what drives ratings at each location, and recovering customers who had a bad experience.
 
-That recovery piece is the biggest difference. With [review-triggered customer recovery](https://www.momos.com/product/customer-recovery), a bad public review can send the customer a recovery form. The local team responds and can issue an offer or credit through the POS, loyalty program or natively in Momos. A CSAT survey follows and prompts the customer to update their public review.
+That recovery piece is the biggest difference. With [review-triggered customer recovery](https://www.momos.com/product/customer-recovery), a bad public review can send the customer a recovery form. The local team responds and can issue an offer or credit through the POS, loyalty program or natively in Momos. A CSAT survey follows and checks whether the fix worked.
 
 **Key features**
 

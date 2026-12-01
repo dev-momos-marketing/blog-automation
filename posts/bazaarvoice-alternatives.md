@@ -32,7 +32,7 @@ The [AI Review Manager](https://www.momos.com/product/ai-review-manager) writes 
 
 - **Unified Inbox:** Reviews from every location and channel in one place, with AI tagging, categorization and real-time alerts.
 - **Alfie, the Experience Agent:** Replies in minutes, trained on your brand voice, and passes hard cases to a human.
-- **Customer recovery:** A bad public review can trigger a recovery form. Local staff respond, offers or credits go out through your POS, loyalty program or natively, and a CSAT survey prompts the customer to update their review.
+- **Customer recovery:** A bad public review can trigger a recovery form. Local staff respond, offers or credits go out through your POS, loyalty program or natively, and a CSAT survey checks whether the fix worked.
 - **Location insights:** See which topics push ratings up or down at each store and where incidents cluster.
 - **Rockie, the Intelligence Agent:** Ask plain-language questions and see review trends by location.
 - **Live translation:** Stores can reply in the reviewer's language.
@@ -245,7 +245,7 @@ It competes with Bazaarvoice on product reviews, with syndication for brands and
 
 **Judge AI replies on hard reviews.** Give vendors a few one-star reviews and see how drafts read and how approval works.
 
-**Ask about recovery.** See whether a bad review can turn into a fix for the customer and a follow-up that asks them to update their review.
+**Ask about recovery.** See whether a bad review can turn into a fix for the customer and a follow-up that checks whether the fix worked.
 
 ## Key takeaways
 
